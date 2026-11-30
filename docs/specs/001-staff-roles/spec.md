@@ -202,12 +202,12 @@ capability creation.
 
 ## 11. Custom roles — how owners make their own
 
-**Principle:** owners never start from a blank list of 26 switches. Three ways in, same result:
+**Principle:** owners never start from a blank list of 26 switches. M1 = simple tick-boxes (D-017). Ways in:
 
 | Way | How it works |
 |---|---|
 | **Start from a default** | Tap a default role → "Make a copy" → rename → adjust switches |
-| **Describe it (AI, confirm)** | Type or say: "Night manager: can check people in and take cash, no refunds, no discounts" → AI proposes a role with the matching capabilities and limits → owner reviews the summary and taps Create. AI follows D-012: it prepares, the owner confirms |
+| ~~Describe it (AI)~~ **Later (M3, D-017)** | Type or say "Night manager: check-ins and cash, no refunds" → AI ticks the boxes → owner confirms. M1 is checkboxes only |
 | **Edit a person directly** | On a staff member: "Ravi also needs to give discounts up to 5%" → creates a personal variant of the role. Shows: "Make this a new role for others too?" |
 
 **Role editor screen:**

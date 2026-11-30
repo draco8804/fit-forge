@@ -29,6 +29,13 @@ Legend: **Copy** = match it · **Improve** = match and do better · **Skip (M1)*
 | AI connector excludes payments, refunds, member create/delete, export (homepage) | Improve | Same idea, built into roles: every tool labelled **auto / confirm / never by AI** |
 | Shifts, payroll (PF/ESI/TDS), commissions, payslips | Skip (M1) | Commissions in M2 with PT; payroll later |
 
+### 2a. Staff screen as seen in a GymForce review video
+Source: screenshot shared by the owner from YouTube, "Best Gym Management Software… GymForce Review 2026" ([youtube.com/watch?v=DvSFVQVJBpo](https://www.youtube.com/watch?v=DvSFVQVJBpo)); I have not watched the video, only this one frame.
+- **Sidebar:** Dashboard, Enquiry, Member, Membership (Memberships, Dues, Upcoming Expiry, Expired), Finance (Expenses, Attendance), Staff, Center Settings, Config. Branch switcher at the top ("GymForce Gym · Primary").
+- **All Staff table:** S.No, Name (+ email), Contact, **Type** (Manager / Trainer / Receptionist), Active/Inactive badge, status filter, search, "Add Staff" button.
+- **Per row:** a "+ Login" button gives a staff member app access ("Activated" once done); ID-card, edit and **delete (trash)** icons.
+- **What it tells us:** one *Type* per person (no multi-role); login is a separate step from adding staff (good idea, we copy it as "Can log in" on/off); delete instead of deactivate risks losing who-collected-what history (we deactivate, spec 001 US-7); permissions are not visible on this screen.
+
 ## 3. Member login & member app
 | GymForce | Our call | FitForge M1 |
 |---|---|---|

@@ -36,3 +36,4 @@ _Read first, update last, every session._
 - 2026-11-30 — MVP = foundation (D-015). D-012 accepted, D-014 rotating QR accepted, D-016 AI cost proposed. Roadmap redrawn as M1–M4 with GitHub Pages view.
 - 2026-11-30 — GymForce inventory for M1 (`docs/06-gymforce-inventory.md`) from 8 public pages; no bulk crawl (robots.txt forbids AI training).
 - 2026-11-30 — Spec 001 §10–12: onboarding flows, custom-role creation (copy / describe with AI / edit person), Member and AI actors. Order decided: roles → brand → app screens → website. GymForce = demo only; checklist in doc 06.
+- 2026-11-30 — D-017: M1 roles = tick-box UI, AI role creation in M3. GymForce staff screen notes added (doc 06 §2a).
