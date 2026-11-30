@@ -134,3 +134,56 @@ Not on Mobbin: Mindbody, Glofox, Amplemarket's dashboard, PostHog.
 - **Owner dashboard:** Mercury/Stripe calm (light-grey canvas, white surfaces, near-black text) **plus Amplemarket-style muted pastel tiles** for the few headline numbers. Pastels carry *meaning* (for example, sage = collected, mustard = due, pink = lapsed, lavender = trials), so colour = information, not decoration.
 - **Member app:** the same pastel family, turned up: bigger colour fields, illustration, the Forge mascot.
 - **One deep brand colour** (to choose in Phase 2/3) for the primary button and selection only; black stays as the strongest CTA, like Amplemarket.
+
+---
+
+# Phase 1c — Hero brand colour research (30 Nov 2026)
+
+Founder's point: soft pastels feel too gentle, but existing gym software looks boring, not premium. Question: which colour gives FitForge energy *and* premium?
+
+## What gym software uses (live sites viewed in Chrome, 30 Nov 2026)
+
+| Product | Look |
+|---|---|
+| Gymdesk | Dark navy photo hero, teal button |
+| Mindbody | **Pale mint/sage background + black buttons**: very close to our 1B base |
+| ABC Glofox | Dark navy-purple, red-orange button |
+| PushPress | White, electric blue |
+| FitnessForce (India, now part of Daxko) | **Beige + mustard yellow**, a purple gradient banner |
+| Virtuagym | White, orange and green |
+| Zen Planner | Dark photo hero, hot pink buttons |
+| Wodify | Not checked (blocked by a bot check) |
+
+**Finding:** gym software is generic blue/teal/orange on white, or dark navy. And two of our 1B ingredients are already taken: **Mindbody owns sage + black**, and **FitnessForce owns mustard in India**. 1B on its own would not stand out as much as we thought.
+
+## What premium gyms and fitness brands use
+
+| Brand | Look |
+|---|---|
+| Equinox | Black and white, cinematic photography, no accent colour |
+| Barry's | Black + one strong red |
+| Orangetheory | One strong orange |
+| cult.fit (India) | Dark UI, real Indian gym photography |
+| Ultrahuman (India) | White, product photography, deep blue button |
+| HealthifyMe (India) | Pale lavender-white, green button |
+
+**Finding:** premium and energetic fitness brands use **real photography or art + mostly neutral + ONE committed, saturated colour**. No one in gym *software* does this.
+
+## Evidence on colour (and its limits)
+
+- Labrecque & Milne (2012, *Journal of the Academy of Marketing Science*): red is linked with **excitement**, blue with **competence**. A follow-up thesis (Copenhagen Business School) found people judge a colour more fitting when it matches the category's mood, and tested sports vs insurance.
+- Colour psychology evidence is thin and depends on culture. Treat it as a guide, then **test with real owners**.
+- **India:** saffron carries strong religious and political meaning, and saffron + green together can read as political. Green alone is broadly positive (health, prosperity) but is also tied to Islam. Yellow is auspicious. **Avoid saffron/orange as the brand colour, and never pair saffron with green.**
+
+## Options shown on the website preview (switcher, bottom-left)
+
+All keep the 1B pastels for tiles and status. Only the **hero colour** changes: buttons, the "new" pill and a full-width closing band.
+
+| Option | Hex | Contrast with white text | For | Against |
+|---|---|---|---|---|
+| **Rep red** (default) | #D63A1C | 4.69 (passes AA) | Energy and excitement (Barry's-level), warm next to the pastels, nobody in gym software owns it | Can read as "alert/error"; needs a separate error red; close to Glofox's orange-red button |
+| Cobalt | #2747D9 | 7.02 | Trust and competence; safest for software | PushPress, Ultrahuman and most SaaS are blue: least distinctive |
+| Plum | #3B1D46 | 14.48 | Most premium and calm (Equinox-like); unusual in fitness | Low energy; purple is used heavily by Indian payment apps |
+| Calm black | #161616 | — | What 1B has today | Not ownable; looks like Mindbody |
+
+**Current recommendation:** Rep red as the single hero colour, with pastels for status and tiles and real art in the hero. Still to validate with 3–5 gym owners (show red vs plum).

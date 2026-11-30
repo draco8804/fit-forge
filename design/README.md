@@ -12,3 +12,8 @@ The canvas is the live, editable version. The files in `mockups/` are snapshots 
 
 Design rules and colour tokens: `docs/05-design-system.md`.
 Research behind them: `docs/04-design-research.md`.
+
+## Website prototype
+
+`prototypes/website/` is a real, working page (HTML + two hero images). Open `index.html` in a browser to run it locally. The live version is published as a Claude artifact.
+Hero art was generated with Higgsfield (D-014).

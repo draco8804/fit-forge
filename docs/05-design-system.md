@@ -6,7 +6,16 @@ Status: **Locked** for the website. To be extended to sign-up, the owner app and
 
 ## Personality in one line
 
-Calm, soft and friendly, with real depth: glass, light and shadow, never loud neon or heavy dark.
+Calm world, bold brand: a soft pastel canvas and playful anime art, with forge orange as the one bold colour. Never loud neon or heavy dark.
+
+## Brand colour (D-013)
+
+| Token | Hex | Use |
+|---|---|---|
+| `orange` | #E8501F | Brand colour: mascot, big fields, closing band |
+| `orange-deep` | #C8410E | Text and buttons with white labels (contrast 4.98:1) |
+
+Over the hero image (orange sky) primary buttons are white with orange text, so they do not disappear.
 
 ## Colour tokens
 
@@ -20,18 +29,20 @@ Calm, soft and friendly, with real depth: glass, light and shadow, never loud ne
 | `surface-muted` | #E4E4E2 | Grey tiles, quote/explainer blocks |
 | `border` | #E2E2DE | Outlines on light buttons and inputs |
 | `divider` | #ECECE8 | Lines between rows |
-| `ink` | #161616 | Main text, primary buttons |
+| `ink` | #161616 | Main text |
 | `ink-secondary` | #55554F | Supporting text |
 | `ink-on-tile` | #2E2E2A | Small text on pastel tiles |
 
 ### Pastels (each has a fixed meaning; never decorative only)
 
-| Token | Base | Glossy gradient (top → bottom) | Meaning in the product |
+| Token | Tile fill (top → bottom, nearly flat) | Border | Meaning in the product |
 |---|---|---|---|
-| `sage` | #B5D3A8 | #CDE3C3 → #B5D3A8 → #A4C896 | Money collected, paid, success |
-| `mustard` | #E2D08F | #EEE1B0 → #E2D08F → #D7C47C | Due soon, needs attention |
-| `lavender` | #CBC8E6 | #DEDCF0 → #CBC8E6 → #BDB9DE | Trials, new, in progress |
-| `blush` | #E6C3DA | #F1D8E8 → #E6C3DA → #DCB2CE | Lapsed, at risk, win-back |
+| `sage` | #CBE3C1 → #BEDAB2 | #B3D1A6 | Money collected, paid, success |
+| `mustard` | #F0E2AC → #E9D898 | #DFCC86 | Due soon, needs attention |
+| `lavender` | #DDDBF3 → #D2CFEE | #C6C2E6 | Trials, new, in progress |
+| `blush` | #F2D8E8 → #EBCCDF | #E0BDD3 | Lapsed, at risk, win-back |
+
+Lesson learned: strong gradients that darken toward the bottom plus heavy shadows made the tiles look cheap. Keep fills flat and matte.
 
 Small status tags use a lighter tint of the same colour: Paid #DCEBD5 · Due #F1E6BF · Trial #E3E1F3 · Lapsed #F3DFEA.
 
@@ -41,9 +52,9 @@ Small status tags use a lighter tint of the same colour: Paid #DCEBD5 · Due #F1
 ## Depth ("gloss") recipe
 
 - **Glass navigation:** white at 72% opacity, 16px background blur, 1px white border, soft shadow.
-- **Dark button:** gradient #2E2E2C → #121211, a 1px light line on the top edge, and a soft drop shadow.
+- **Primary button:** forge orange gradient #DD4A14 → #C23D0C, white label, a 1px light line on the top edge, and a soft drop shadow. Over the hero image: white button with orange text.
 - **Light button:** white → #F6F6F4 gradient, 1px border #E2E2DE, small shadow.
-- **Tiles:** pastel gradient, a 1px light line on top, a hairline inner border, and a soft shadow underneath.
+- **Tiles:** flat pastel fill, a 1px light line on top, a border in the tile's own hue, almost no shadow.
 - **Product shots:** a frosted frame, a large soft shadow, a slight 3D tilt, and a blurred pastel aura behind.
 
 ## Type
@@ -55,11 +66,11 @@ Small status tags use a lighter tint of the same colour: Paid #DCEBD5 · Due #F1
 
 - Corner radius: 8–9px buttons, 12px tiles, 14px nav, 18–20px large frames.
 - Centred hero; generous space (about 120px) between sections.
-- The primary button is always black; only one primary button per area.
+- The primary button is forge orange; only one primary button per area.
 
 ## Still to decide
 
-- One deep **brand colour** for selection and links (optional; black may be enough).
+- ~~Brand colour~~ → forge orange (D-013).
 - Dark mode values.
 - **Contrast check** of every text/background pair against WCAG AA.
 - Iconography, spacing scale and components (after the website is approved).
