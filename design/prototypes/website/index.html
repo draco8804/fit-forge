@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FitForge — Gym software</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, warm, premium; a gym owner's quiet Monday morning.
+   IDEA: a painted dawn landscape with one giant kettlebell by the lake: the gym, made peaceful.
+   PICTURE: anime sunrise island above the clouds: two lifters flexing, bouncing smiling weights; slow zoom on scroll.
+   COLOUR and TYPE: canvas #EFEFED, ink #161616, sage/mustard/lavender/blush; Geist 400, Caveat for one note.
+   LAYOUT: full-bleed scene, headline in the fade, tilted product frame that flattens, pastel bento, CTA. */
+:root{--accent:#E8501F;--accent-deep:#C8410E;--btn-top:#DD4A14;--btn-bot:#C23D0C;color-scheme:light;--bg:#EFEFED;--ink:#161616;--ink2:#55554F;--line:#E2E2DE;--sage:#B5D3A8;--mustard:#E2D08F;--lav:#CBC8E6;--blush:#E6C3DA}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+
+/* nav */
+.nav{position:fixed;inset:14px 0 auto;z-index:20;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
+.nav-in{pointer-events:auto;width:min(1180px,100%);display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding:10px 10px 10px 18px;border-radius:16px;border:1px solid transparent;transition:background .35s,box-shadow .35s,border-color .35s,backdrop-filter .35s}
+.nav-in,.nav.solid .nav-in{background:rgba(255,255,255,.7);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border-color:rgba(255,255,255,.9);box-shadow:0 1px 2px rgba(0,0,0,.05),0 14px 34px -14px rgba(0,0,0,.2)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:18px;letter-spacing:-.02em}
+.links{display:flex;gap:24px;flex:1;font-size:15px}
+.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:10px;font:500 15px Geist,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px)}
+.dark{color:#fff;background:linear-gradient(180deg,var(--btn-top),var(--btn-bot));box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 2px rgba(0,0,0,.25),0 8px 20px -6px rgba(0,0,0,.35)}
+.dark:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 1px 2px rgba(0,0,0,.25),0 12px 26px -6px rgba(0,0,0,.4)}
+.light{color:var(--ink);background:linear-gradient(180deg,#fff,#F5F5F3);border:1px solid var(--line);box-shadow:inset 0 1px 0 #fff,0 1px 2px rgba(0,0,0,.06),0 6px 14px -6px rgba(0,0,0,.14)}
+.nav .btn{min-height:40px;padding:0 15px;font-size:14px}
+
+/* hero scene */
+.hero{position:relative;height:min(100svh,1000px);min-height:640px;overflow:hidden;background:#C97A7E}
+.hero picture,.hero .art{position:absolute;inset:0;width:100%;height:100%}
+.hero .art{object-fit:cover;object-position:50% 62%;transform-origin:50% 70%;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(58% 34% at 50% 26%,rgba(70,22,38,.42),rgba(70,22,38,0) 75%),radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(20,14,20,.35) 100%),linear-gradient(180deg,rgba(60,24,40,.38) 0%,rgba(60,24,40,0) 40%)}
+.fade{position:absolute;z-index:1;inset:auto 0 0;height:16%;background:linear-gradient(180deg,rgba(239,239,237,0),var(--bg))}
+.hero-copy{position:absolute;z-index:2;inset:clamp(96px,14vh,150px) 0 auto;text-align:center;padding:0 20px;color:#fff}
+h1{margin:0 auto;max-width:15ch;font-weight:400;font-size:clamp(40px,6vw,80px);line-height:1.02;letter-spacing:-.045em;text-wrap:balance}
+.hero h1{text-shadow:0 2px 30px rgba(80,20,30,.35)}
+.lede{margin:18px auto 0;max-width:52ch;font-size:clamp(16px,1.4vw,19px);color:var(--ink2)}
+.hero .lede{color:rgba(255,255,255,.92);text-shadow:0 1px 14px rgba(80,20,30,.4)}
+.hero .light{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:none}
+.hero .dark{background:#fff;color:var(--accent-deep);box-shadow:0 1px 2px rgba(0,0,0,.15),0 12px 28px -10px rgba(0,0,0,.4)}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+
+/* product */
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}
+.stage{max-width:1120px;margin:0 auto;perspective:1800px;position:relative}
+.aura{position:absolute;inset:6% -6% -4%;filter:blur(44px);background:radial-gradient(40% 50% at 18% 40%,rgba(181,211,168,.8),transparent 70%),radial-gradient(36% 46% at 82% 35%,rgba(203,200,230,.85),transparent 70%),radial-gradient(34% 44% at 55% 88%,rgba(230,195,218,.75),transparent 70%),radial-gradient(28% 40% at 42% 8%,rgba(226,208,143,.6),transparent 70%)}
+.frame{position:relative;transform-origin:50% 0;transform:rotateX(18deg) scale(.94);border-radius:22px;padding:12px;background:linear-gradient(180deg,rgba(255,255,255,.8),rgba(255,255,255,.4));border:1px solid rgba(255,255,255,.95);box-shadow:0 2px 4px rgba(0,0,0,.04),0 50px 100px -36px rgba(40,40,60,.4);will-change:transform}
+.app{background:#fff;border-radius:13px;padding:clamp(16px,2.4vw,28px);box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}
+.app-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.hi{font-size:clamp(19px,2vw,24px);font-weight:500;letter-spacing:-.02em}
+.sub{font-size:14px;color:var(--ink2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;padding:8px 12px;border-radius:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-top:20px}
+.tile{position:relative;overflow:hidden;isolation:isolate;border-radius:14px;padding:16px;min-height:124px;display:flex;flex-direction:column;background:#fff;border:1px solid #ECECE8;box-shadow:0 1px 2px rgba(0,0,0,.035),0 10px 28px -18px rgba(0,0,0,.14)}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--wash,transparent)}
+.tile b{font-weight:400;font-size:clamp(28px,3vw,36px);letter-spacing:-.03em;line-height:1.1}
+.tile span{font-size:13px;color:var(--ink2)}
+.tile i{margin-top:auto;font-style:normal;font-weight:500;font-size:13px;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 25%,transparent);text-underline-offset:3px}
+.g-sage{--wash:linear-gradient(180deg,#CBE3C1,#BEDAB2);border-color:#B3D1A6}
+.g-mus{--wash:linear-gradient(180deg,#F0E2AC,#E9D898);border-color:#DFCC86}
+.g-lav{--wash:linear-gradient(180deg,#DDDBF3,#D2CFEE);border-color:#C6C2E6}
+.g-blush{--wash:linear-gradient(180deg,#F2D8E8,#EBCCDF);border-color:#E0BDD3}
+.g-grey{background:#F6F6F4;border-color:#ECECE8}
+.g-sage,.g-mus,.g-lav,.g-blush{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 1px 2px rgba(0,0,0,.04)}
+.g-sage span,.g-mus span,.g-lav span,.g-blush span,.g-sage small,.g-mus small,.g-lav small,.g-blush small{color:#3A3A34}
+.rows{margin-top:16px;border:1px solid #ECECE8;border-radius:12px}
+.row{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:12px 16px;font-size:14px}
+.row+.row{border-top:1px solid #ECECE8}
+.row strong{font-weight:500;flex:1 1 150px}.row em{font-style:normal;color:var(--ink2);flex:1 1 200px}
+.tag{font-size:12px;padding:3px 9px;border-radius:6px}
+.note{position:absolute;right:-2%;top:-64px;font:26px/1 Caveat,cursive;color:var(--ink2);transform:rotate(-6deg);text-align:left}
+.sample{max-width:1120px;margin:14px auto 0;font-size:13px;color:var(--ink2);text-align:center}
+
+/* bento */
+h2{margin:0 auto;text-align:center;font-weight:400;font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.04em;text-wrap:balance;max-width:18ch}
+.bento{max-width:1060px;margin:44px auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.b{border-radius:14px;padding:22px;min-height:196px;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.b:hover{transform:translateY(-3px)}
+.b big{font-size:clamp(32px,3.4vw,42px);letter-spacing:-.035em;line-height:1.05}
+.b small{font-size:14px;color:var(--ink2);margin-top:4px}
+.b strong{margin-top:auto;font-weight:600;font-size:15px;padding-top:16px}
+.b p{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.45;letter-spacing:-.01em}
+.b .meta{margin-top:auto;padding-top:16px;font-size:14px;color:var(--ink2)}
+.wide{grid-column:span 2}
+.b.tile{min-height:196px}
+
+/* close */
+.close{text-align:center;background:linear-gradient(180deg,#EC5A27,var(--accent-deep));color:#fff;margin-top:clamp(40px,6vw,80px);transition:background .4s}
+.close p{margin:18px 0 0;font-size:17px;color:rgba(255,255,255,.82)}
+.close .dark{background:#fff;color:var(--accent-deep);box-shadow:0 1px 2px rgba(0,0,0,.2),0 10px 24px -8px rgba(0,0,0,.35)}
+.close .light{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);box-shadow:none}
+footer{max-width:1060px;margin:0 auto;padding:28px max(5vw,16px) 44px;border-top:1px solid #DCDCD8;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px;color:var(--ink2)}
+footer nav{display:flex;gap:20px}
+
+@media(max-width:860px){.links{display:none}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.note{display:none}}
+@media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.wide{grid-column:auto}.nav .light{display:none}.hero{min-height:640px}}
+@media(prefers-reduced-motion:reduce){.frame{transform:none!important}.art{transform:none!important}.b:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+<div class="nav-in">
+<a class="brand" href="#top" aria-label="FitForge home">
+<svg width="24" height="24" viewBox="0 0 30 30" aria-hidden="true"><path d="M10 10.5c0-4.2 10-4.2 10 0" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round"/><path d="M5 18.5a10 8.5 0 0 1 20 0c0 5.5-4.5 7.5-10 7.5S5 24 5 18.5z" fill="#161616"/></svg>FitForge</a>
+<nav class="links" aria-label="Main"><a href="#product">Product</a><a href="#week">Why FitForge</a><a href="#pricing">Pricing</a></nav>
+<a class="btn light" href="#pricing">Log in</a>
+<a class="btn dark" href="#pricing">Start free</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="FitForge">
+<picture><source media="(max-width: 900px)" srcset="hero-wide-1400.webp"><img class="art" id="art" src="hero-wide.webp" width="2248" height="1200" alt="Two cartoon lifters flex at sunrise on a grassy island above the clouds, with a squat rack, a bench with a tablet, and smiling kettlebells and dumbbells bouncing around them"></picture>
+<div class="fade"></div>
+<div class="hero-copy">
+<h1>Run your gym. Keep your members.</h1>
+<p class="lede">Memberships, UPI payments, check-ins and WhatsApp reminders in one calm app, built for gyms in India.</p>
+<div class="cta"><a class="btn dark" href="#pricing">Start free for 30 days</a><a class="btn light" href="#pricing">Book a demo</a></div>
+</div>
+</section>
+
+<section class="band" id="product" aria-labelledby="ph">
+<h2 id="ph" style="margin-bottom:56px">Everything you need on Monday morning, on one screen</h2>
+<div class="stage">
+<div class="aura" aria-hidden="true"></div>
+<div class="note" aria-hidden="true">your whole gym,<br>at a glance</div>
+<div class="frame" id="frame">
+<div class="app" role="img" aria-label="FitForge owner screen: collected today, plans ending, trials and lapsed members, with a short list of members">
+<div class="app-top">
+<div><div class="hi">Good morning, Rohan</div><div class="sub">Iron Temple, Indiranagar. 38 people training now.</div></div>
+<div class="chips"><span class="chip dark">Check in</span><span class="chip light">Take payment</span><span class="chip light">Add member</span></div>
+</div>
+<div class="tiles" id="tiles"></div>
+<div class="rows" id="rows"></div>
+</div>
+</div>
+</div>
+<p class="sample">Sample gym and members, for illustration.</p>
+</section>
+
+<section class="band" id="week" aria-labelledby="wh" style="padding-top:0">
+<h2 id="wh">What changes in your first week</h2>
+<div class="bento">
+<div class="b tile g-mus"><big>2 taps</big><small>to check a member in</small><strong>Front desk</strong></div>
+<div class="b tile g-sage"><big>₹ on time</big><small>UPI link on WhatsApp before a plan ends</small><strong>Renewals</strong></div>
+<div class="b tile g-grey wide"><p>No more notebook. Every member, plan and payment sits in one list you can search by name or phone number.</p><div class="meta">Import your Excel sheet on day one</div></div>
+<div class="b tile g-grey wide"><p>See who stopped coming before they quit. FitForge flags regulars who haven’t checked in for 10 days.</p><div class="meta">Win them back with one message</div></div>
+<div class="b tile g-lav"><big>1 app</big><small>for owner, front desk and trainers</small><strong>Your team</strong></div>
+<div class="b tile g-blush"><big>Your app</big><small>members book classes with your gym’s name on it</small><strong>Members</strong></div>
+</div>
+</section>
+
+<section class="band close" id="pricing" aria-labelledby="prh">
+<h2 id="prh">One price per gym. Every member included.</h2>
+<p>Pricing is being finalised with our first gyms. No setup fee, cancel anytime.</p>
+<div class="cta"><a class="btn dark" href="#top">Start free for 30 days</a><a class="btn light" href="#top">Book a demo</a></div>
+</section>
+</main>
+
+<footer><span>FitForge. Made in India for gyms everywhere.</span><nav aria-label="Footer"><a href="#top">Privacy</a><a href="#top">Terms</a><a href="#top">Contact</a></nav></footer>
+
+<script>
+{
+const tiles=[
+ {n:'₹18,400',l:'Collected today',a:'See payments',c:'g-sage'},
+ {n:'12',l:'Plans end this week',a:'Send reminders',c:'g-mus'},
+ {n:'4',l:'On trial',a:'Offer plans',c:'g-lav'},
+ {n:'21',l:'Lapsed this month',a:'Win them back',c:'g-blush'}];
+const rows=[
+ {n:'Ananya Sharma',d:'Quarterly plan ends tomorrow',t:'Due',bg:'#F1E6BF'},
+ {n:'Sneha Iyer',d:'Trial, 4th visit this week',t:'Trial',bg:'#E3E1F3'},
+ {n:'Rahul Mehta',d:'Paid ₹6,200 by UPI at 10:48',t:'Paid',bg:'#DCEBD5'}];
+document.getElementById('tiles').innerHTML=tiles.map(t=>`<div class="tile ${t.c}"><b>${t.n}</b><span>${t.l}</span><i>${t.a}</i></div>`).join('');
+document.getElementById('rows').innerHTML=rows.map(r=>`<div class="row"><strong>${r.n}</strong><em>${r.d}</em><span class="tag" style="background:${r.bg}">${r.t}</span></div>`).join('');
+
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),frame=document.getElementById('frame');
+const art=document.getElementById('art');
+let ticking=false;
+const update=()=>{
+ const y=scrollY;
+ nav.classList.toggle('solid',y>40);
+ if(!reduce){
+  if(y<1400)art.style.transform=`translate3d(0,${(y*0.25).toFixed(1)}px,0) scale(${(1+y*0.00035).toFixed(4)})`;
+  const r=frame.getBoundingClientRect(),vh=innerHeight;
+  const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*0.75)));
+  frame.style.transform=`rotateX(${(18*(1-p)).toFixed(2)}deg) scale(${(0.94+0.06*p).toFixed(3)})`;
+ }
+ ticking=false;
+};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
+addEventListener('resize',update);
+update();
+}
+</script>
+</body>
+</html>

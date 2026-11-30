@@ -11,7 +11,9 @@ _Read first, update last, every session._
 - [ ] Confirm stack (D-003)
 - [x] Design research (Mobbin: 16 apps + 12 dashboards) → `docs/04-design-research.md`
 - [x] Design direction locked: website 1B (D-010) → `docs/05-design-system.md`, mockups in `design/`
-- [ ] Website: approve 1B content, then add real imagery (Higgsfield)
+- [x] Website prototype live (1B + forge orange + Higgsfield hero) → `design/prototypes/website/`
+- [ ] Website: woman's toned-arms edit, tablet scroll-zoom into dashboard, 5-second test with 2–3 people
+- [ ] Validate pastels + orange with 3–5 gym owners
 - [ ] Owner sign-up + gym setup flow (design)
 - [x] Push repo to GitHub (draco8804/fit-forge)
 
@@ -25,3 +27,4 @@ _Read first, update last, every session._
 - 2026-11-30 — Project started. Research + vision + spec 001 drafted.
 - 2026-11-30 — Decided PWA-first (D-007), MCP architecture (D-008), capability limits (D-009). Repo live on GitHub.
 - 2026-11-30 — Design research on Mobbin; website 1B locked as the visual direction (D-010, D-011, D-012).
+- 2026-11-30 — Brand colour research; forge orange chosen (D-013). Website prototype built and published with the island hero (D-014).

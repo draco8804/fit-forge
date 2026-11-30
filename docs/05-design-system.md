@@ -8,6 +8,15 @@ Status: **Locked** for the website. To be extended to sign-up, the owner app and
 
 Calm, soft and friendly, with real depth: glass, light and shadow, never loud neon or heavy dark.
 
+## Brand colour (D-013)
+
+| Token | Hex | Use |
+|---|---|---|
+| `orange` | #E8501F | Brand colour: mascot, big fields, closing band |
+| `orange-deep` | #C8410E | Text and buttons with white labels (contrast 4.98:1) |
+
+Over the hero image (orange sky) primary buttons are white with orange text, so they do not disappear.
+
 ## Colour tokens
 
 ### Neutrals (most of every screen)
@@ -59,7 +68,7 @@ Small status tags use a lighter tint of the same colour: Paid #DCEBD5 · Due #F1
 
 ## Still to decide
 
-- One deep **brand colour** for selection and links (optional; black may be enough).
+- ~~Brand colour~~ → forge orange (D-013).
 - Dark mode values.
 - **Contrast check** of every text/background pair against WCAG AA.
 - Iconography, spacing scale and components (after the website is approved).
