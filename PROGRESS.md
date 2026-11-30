@@ -14,11 +14,14 @@ _Read first, update last, every session._
 - [ ] Phase 1 sections 3–7: review mining, product walkthroughs, India specifics, AI apps, gap analysis
 - [x] MVP feature list (draft) → `docs/05-mvp-features.md`
 - [x] D-011 accepted; PT + classes added to MVP
-- [ ] Owner decides S1/S2, S6, D-012, D-013
+- [x] MVP scope set to foundation only (D-015); roadmap + visual page (`docs/index.html`)
+- [ ] Owner: turn on GitHub Pages (Settings → Pages → main, /docs)
+- [ ] Owner decides D-016 (AI cost) and public vs private repo
 - [ ] Roles & capabilities deep dive: add Member and AI as actors in spec 001
 - [ ] Validate hypotheses H1–H8 with real gym owners (first: our gym-owner friend)
 
 ## Next
+0. Roles & capabilities deep dive (spec 001: add Member + AI actors, tool safety labels)
 1. Spec 001 → `plan.md` (DB schema, RLS policies, API) and `tasks.md`
 2. Scaffold app (Next.js + Supabase), CI with permission-matrix test
 3. Design system: tokens + core components
@@ -30,3 +33,4 @@ _Read first, update last, every session._
 - 2026-11-30 — Market research sections 1–2: admin features are commodity in India; first 90 days of retention is the gap. Hypotheses H1–H6 logged.
 - 2026-11-30 — MVP feature list drafted: 8 table-stakes + 6 AI-first features. D-010 product rule accepted; D-011 B2B2C identity proposed.
 - 2026-11-30 — D-011 accepted (one person across gyms). PT + classes in MVP. Proposed D-012 (one AI assistant, many tools) and D-013 (member food logging in MVP).
+- 2026-11-30 — MVP = foundation (D-015). D-012 accepted, D-014 rotating QR accepted, D-016 AI cost proposed. Roadmap redrawn as M1–M4 with GitHub Pages view.

@@ -1,6 +1,8 @@
 # 05 — MVP feature list (draft)
 
-**Status:** Draft, awaiting owner review · **Date:** 30 Nov 2026
+**Status:** Feature catalogue · **Date:** 30 Nov 2026
+
+> **Scope update (D-015):** the MVP is now **foundation only**: design system + website, roles & capabilities, member login. Everything else in this doc is the full feature catalogue, sequenced into milestones M2–M4 in `03-roadmap.md` (visual: `index.html`). Check-in uses a 30-second rotating QR scanned at the front desk (D-014). Food logging stays in-app, in M4.
 **Builds on:** `02-product-vision.md`, `03-roadmap.md`, `04-market-research.md`, spec 001
 **Product rule (D-010):** *If a feature makes the app more powerful but significantly harder to use, we haven't finished designing it.*
 
