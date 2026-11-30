@@ -47,6 +47,17 @@ Legend: **Copy** = match it · **Improve** = match and do better · **Skip (M1)*
 | Marketing site: feature pages, 200+ blog posts, free tools (calculators, generators) | Note | Our M1 website is **one story page with two doors**, not a feature catalogue. Free tools are a good SEO idea for later |
 
 ## 5. What we still can't see (needs hands-on)
+**Update 30 Nov:** GymForce offers no self-serve free trial; signing up leads to a sales demo (matches their Terms, which mention only a granted 7-day promotional trial).
+
+### Demo checklist (M1 areas). Ask before recording the call.
+**Onboarding:** How long from sign-up to first use? What does the owner fill in? Can I set it up myself or does your team do it? How is data imported?
+**Staff & roles:** Show me adding a receptionist. What exactly can a receptionist see and do? Can I create my own role on the Growth plan? Can one person be both trainer and receptionist? Can a manager refund? Is there a log of who changed what? How do staff log in?
+**Member login:** Show the member app sign-up. What happens if a member joins a second gym or branch? How does the QR change, and how is it scanned?
+**AI:** What can GymForce AI do today? What is it not allowed to do?
+**Money:** Exact price for ~200 members; what's in each plan; setup fees; WhatsApp message costs.
+**Pain probe:** What do gym owners complain about most? Why do gyms leave GymForce?
+
+
 Public pages don't show: exact permission toggles per role, the owner's first-run screens, how staff invites work, member-app screens, and error states. Options:
 1. **Our gym-owner friend:** if his gym already uses GymForce (or another tool), a 30-minute screen-share is the best source.
 2. **Free trial, run by a person:** sign up for the 14-day trial and screenshot the onboarding, roles screen and member app. (This should be done by you or your friend, under their terms, not by an automated tool.)

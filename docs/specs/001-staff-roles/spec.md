@@ -1,6 +1,6 @@
 # Spec 001 — Owner onboarding, staff, roles & capabilities
 
-**Status:** Draft — awaiting owner review
+**Status:** Draft — awaiting owner review (§10–12 added 30 Nov 2026)
 **Why first:** The first thing a gym owner does is set up his gym and his people. Every later feature
 (payments, attendance, reports) asks "is this person allowed?" — so permissions must exist before anything else.
 
@@ -177,3 +177,71 @@ capability creation.
 - Q2: Manager `payments.refund` → **up to ₹2,000, above that needs owner approval**?
 - Q3: Front Desk `memberships.discount` → **up to 10%**?
 - Q4: Keep "Accountant" default role in MVP → **yes, it costs nothing (it's just a bundle)**?
+
+---
+
+## 10. Onboarding flows (what each screen does — visual design comes after the brand step)
+
+### Owner (target: under 2 minutes, US-1–US-3)
+| Step | Screen | What happens | Simplicity rule |
+|---|---|---|---|
+| 1 | Phone | Enter mobile number → 6-digit OTP (WhatsApp, SMS fallback) | No password, no email required |
+| 2 | Your gym | Search "Find your gym on Google" → name, address and hours fill in. Manual entry if not found. Add approximate member count | One screen; everything optional except name and city |
+| 3 | Your team | "Who works with you?" Pick: *Just me* · *Me + front desk* · *Me + manager + trainers* → the matching default roles are switched on | One tap; can change later |
+| 4 | Home + checklist | ① Add your staff ② Customise roles (optional) ③ Invite members — later milestones add plans, members, first payment | Never an empty dashboard |
+
+### Staff (invited)
+1. WhatsApp/SMS invite: "Anita added you to Iron Paradise Gym as Front Desk" → link.
+2. OTP on the same phone number → "Welcome, Ravi. You're Trainer + Front Desk." (lists what they can do in plain words).
+3. Lands on their role's home. Screens they can't use are hidden, not greyed out.
+
+### Member
+1. Link from the gym on WhatsApp → phone → OTP.
+2. If the number already belongs to a FitForge member (D-011), the new gym is added to their account; otherwise a new profile is created (name, optional photo, optional goal).
+3. Member home: gym switcher (if more than one gym) + profile. Pass, dues and check-in arrive in M2.
+
+## 11. Custom roles — how owners make their own
+
+**Principle:** owners never start from a blank list of 26 switches. Three ways in, same result:
+
+| Way | How it works |
+|---|---|
+| **Start from a default** | Tap a default role → "Make a copy" → rename → adjust switches |
+| **Describe it (AI, confirm)** | Type or say: "Night manager: can check people in and take cash, no refunds, no discounts" → AI proposes a role with the matching capabilities and limits → owner reviews the summary and taps Create. AI follows D-012: it prepares, the owner confirms |
+| **Edit a person directly** | On a staff member: "Ravi also needs to give discounts up to 5%" → creates a personal variant of the role. Shows: "Make this a new role for others too?" |
+
+**Role editor screen:**
+- At the top, a **live plain-language summary** that rewrites itself as switches change: "Front Desk – Evening can add members, sell plans at listed price, take payments. Cannot refund or see finance reports."
+- Switches grouped as in §2 (Members, Payments, Attendance…), each with a one-line explanation.
+- **Limits inline** where a capability supports them: "Refund up to ₹ [2,000]", "Discount up to [10] %", "Phone numbers: [masked]".
+- Sensitive switches show a warning (US-12).
+- **Impact preview** before saving: "Affects 3 staff: Ravi, Priya, Amit" (US-11).
+
+**Rules:**
+1. Owners combine existing capabilities; they cannot invent new ones. The code only knows the capabilities in §2, so a made-up one would do nothing.
+2. Default roles can't be deleted. If edited, "Reset to default" restores them.
+3. The Owner role is locked (§3 notes).
+4. Nobody can create or edit a role with more power than they hold (rule 3, §5).
+
+## 12. Two more actors: Member and AI
+
+### Member capabilities (fixed, not editable by the gym)
+| Capability | Meaning |
+|---|---|
+| `self.profile` | View and edit own profile |
+| `self.gyms` | See own gyms and switch between them |
+| `self.membership.view` | See own plan, days left, dues (M2) |
+| `self.pay` | Pay own dues (M2) |
+| `self.pass` | Show own rotating check-in QR (M2, D-014) |
+| `self.data` | Own workouts, food, body data — member-owned (D-011); trainer sees them only with consent |
+
+### AI
+- **AI never has more power than the person it is helping.** When the assistant acts for Ravi (Trainer + Front Desk), it can use only Ravi's capabilities.
+- Every tool also carries a safety label (D-012):
+  | Label | Rule | Examples |
+  |---|---|---|
+  | auto | Runs straight away | search, reports, member lookup |
+  | confirm | AI prepares, person taps Confirm | add member, record payment, create role, send WhatsApp |
+  | never by AI | Screen only | refund, delete member, export data, change Owner, `roles.manage` edits to the Owner role |
+- Every AI action is written to the audit log as "Ravi (via AI)".
+- Outside AIs via MCP (M3) follow the same rules, signed in as the person.
