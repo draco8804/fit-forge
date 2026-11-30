@@ -21,6 +21,19 @@
 
 **Rule:** code checks capabilities, never role names. `can(staff, "payments.refund", branch)`.
 
+### Capability limits (optional rules on a capability)
+Some capabilities can carry a limit instead of being simply on/off:
+
+| Capability | Limit type | Example |
+|---|---|---|
+| `payments.refund` | max amount per refund | Manager may refund up to ₹2,000; above that → owner approval request |
+| `memberships.discount` | max % | Front Desk may give up to 10% |
+| `members.contact` | masked | Can WhatsApp the member, but phone number shown as 98xxxxxx21 |
+
+No limit set = full capability. Over the limit = the action becomes an **approval request** to someone
+who holds the capability without that limit (owner gets it on WhatsApp/app, taps Approve/Reject).
+This is the same system as roles, not a separate feature.
+
 ## 2. Capabilities (MVP catalogue)
 
 Grouped as the owner sees them in the UI. `(own)` = scope can be limited to assigned members.
@@ -159,7 +172,8 @@ Notes:
 Payroll, shift scheduling, commissions, staff attendance via biometric, multi-branch UI, custom
 capability creation.
 
-## 9. Open questions for owner
-- Q1: Should Front Desk see member phone numbers, or only a "WhatsApp" button (privacy)?
-- Q2: Should Managers be allowed refunds up to a limit (e.g. ₹2,000)?
-- Q3: Do you need an "Accountant" role in MVP, or drop it?
+## 9. Open questions for owner (proposed defaults in bold)
+- Q1: Front Desk `members.contact` → **masked** (can message, can't copy numbers)?
+- Q2: Manager `payments.refund` → **up to ₹2,000, above that needs owner approval**?
+- Q3: Front Desk `memberships.discount` → **up to 10%**?
+- Q4: Keep "Accountant" default role in MVP → **yes, it costs nothing (it's just a bundle)**?
