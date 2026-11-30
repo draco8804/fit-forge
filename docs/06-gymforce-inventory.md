@@ -1,0 +1,60 @@
+# 06 — GymForce feature inventory for M1 (MVP)
+
+**Date read:** 30 Nov 2026 · **Method:** manual reading of 8 public pages on gymforce.in (homepage, sitemap, owner app, member app, staff & payroll, white-label, FAQ, robots.txt).
+**Rules we follow:** GymForce's robots.txt allows reading for reference but forbids AI training and blocks bulk AI crawlers. So: no automated crawl, no copying of their text, screens or code. We record **which features exist**; how we build them is ours.
+**Limits:** marketing pages only. Real screens and flows need hands-on use (14-day free trial, per their FAQ) — see §5.
+
+Legend: **Copy** = match it · **Improve** = match and do better · **Skip (M1)** = later milestone or never.
+
+---
+
+## 1. Owner sign-up & onboarding
+| GymForce (public pages) | Our call | FitForge M1 |
+|---|---|---|
+| Owner gets master credentials during onboarding; login with email or phone **+ password** | Improve | Phone **OTP**, no password (spec 001 US-1) |
+| "Most gyms configured within 24 hours" with their team | Improve | Self-serve: sign-up → setup screen → checklist in **< 2 minutes** |
+| Onboarding team migrates members, plans, payments and attendance from spreadsheets | Copy later | Excel import in M2; AI snap-to-import in M3 |
+| 14-day free trial; unlimited members; no per-member fees | Copy | Same pricing shape (decide in Phase 2 strategy) |
+
+## 2. Staff, roles & permissions
+| GymForce | Our call | FitForge M1 (spec 001) |
+|---|---|---|
+| Named roles: trainer, manager, receptionist; each restricted | Copy | Owner, Manager, Front Desk, Trainer, Accountant |
+| Permissions "configurable"; lower tiers list "staff access management", while **custom roles & tailored permissions are listed under Enterprise** | Improve | Clone & edit roles on **every plan** |
+| Staff logins created by owner | Copy | WhatsApp/SMS invite link + OTP |
+| Owner approves discounts | Improve | General **capability limits + approval requests** (refund ≤ ₹2,000, discount ≤ 10%) |
+| Staff activity visible per branch | Copy | Last active + **audit log** of every sensitive action |
+| Audit log, 2FA, per-role permission detail: **not stated** | Improve | Audit log in M1; OTP login is a second factor by default |
+| One person, several roles: **not stated** | Improve | **Multi-hat staff**: Ravi = Trainer + Front Desk, one account |
+| AI connector excludes payments, refunds, member create/delete, export (homepage) | Improve | Same idea, built into roles: every tool labelled **auto / confirm / never by AI** |
+| Shifts, payroll (PF/ESI/TDS), commissions, payslips | Skip (M1) | Commissions in M2 with PT; payroll later |
+
+## 3. Member login & member app
+| GymForce | Our call | FitForge M1 |
+|---|---|---|
+| Login: mobile number registered with the gym + **4-digit OTP** via WhatsApp or SMS; no password | Copy, harden | Same flow, **6-digit OTP**, rate-limited |
+| Works only if the member's gym uses GymForce; multi-branch pass within a chain | Improve | **One identity across gyms**, switch gyms (D-011) |
+| Dynamic QR scanned at turnstiles | Copy | 30-second rotating QR at the front desk (D-014) — **built in M2** with attendance |
+| Native iOS/Android apps | Different | Web pass via WhatsApp link, installable (PWA, D-007); no app-store wait |
+| Sees workouts, diet, check-in history, streaks, renewals payment, GST receipts, class & PT bookings | Skip (M1) | M1 member home shows profile + gym switcher; the rest comes in M2/M4 |
+| Plan details and dues: **not stated** on the page | Improve (M2) | Days left + dues on the first screen |
+
+## 4. Branding & website
+| GymForce | Our call | FitForge |
+|---|---|---|
+| White-label: logo, colours, theme across apps; own App Store/Play listings; custom domain & login page; **2–4 weeks** to launch | Improve later | Because our member side is web-based, gym logo + colours can apply **instantly**, with no app-store submission. Phase 3 |
+| Website builder (Pro tier, homepage) | Skip | Not planned before Phase 3 |
+| Marketing site: feature pages, 200+ blog posts, free tools (calculators, generators) | Note | Our M1 website is **one story page with two doors**, not a feature catalogue. Free tools are a good SEO idea for later |
+
+## 5. What we still can't see (needs hands-on)
+Public pages don't show: exact permission toggles per role, the owner's first-run screens, how staff invites work, member-app screens, and error states. Options:
+1. **Our gym-owner friend:** if his gym already uses GymForce (or another tool), a 30-minute screen-share is the best source.
+2. **Free trial, run by a person:** sign up for the 14-day trial and screenshot the onboarding, roles screen and member app. (This should be done by you or your friend, under their terms, not by an automated tool.)
+3. **YouTube demos:** GymForce or reseller walkthroughs. Record the link and timestamp for anything we use.
+
+## 6. Bottom line for M1
+- **Copy as-is:** role names, OTP member login, dynamic-QR idea, unlimited-member pricing shape.
+- **Our edge in M1:** OTP for owners too, custom roles on every plan, multi-hat staff, capability limits with approvals, audit log, AI safety labels, one member identity across gyms, self-serve setup in minutes.
+- **Not in M1:** biometrics, payroll, white-label apps, website builder, workouts/diet.
+
+Sources: gymforce.in — [/](https://gymforce.in/), [/apps/owners/](https://gymforce.in/apps/owners/), [/apps/members/](https://gymforce.in/apps/members/), [/features/gym-staff-payroll/](https://gymforce.in/features/gym-staff-payroll/), [/features/white-label-gym-software/](https://gymforce.in/features/white-label-gym-software/), [/faq/](https://gymforce.in/faq/), [/sitemap.xml](https://gymforce.in/sitemap.xml), [/robots.txt](https://gymforce.in/robots.txt). Read 30 Nov 2026.
