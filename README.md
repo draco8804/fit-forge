@@ -1,0 +1,14 @@
+# FitForge
+
+Gym management that an owner can run from his phone — and that members actually like opening.
+
+## Start here
+| File | What it is |
+|---|---|
+| [PROGRESS.md](PROGRESS.md) | Where we are, what's next |
+| [docs/01-research.md](docs/01-research.md) | How AI-era teams build software, design principles, competitor landscape |
+| [docs/02-product-vision.md](docs/02-product-vision.md) | Who it's for, unique features, website story, AI buddy |
+| [docs/03-roadmap.md](docs/03-roadmap.md) | MVP → Phase 2 → Phase 3 |
+| [docs/specs/001-staff-roles/spec.md](docs/specs/001-staff-roles/spec.md) | First spec: owner onboarding, staff, roles, capabilities |
+| [docs/decisions.md](docs/decisions.md) | Decision log + open questions |
+| [AGENTS.md](AGENTS.md) | Rules for AI coding agents in this repo |
