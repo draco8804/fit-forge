@@ -14,7 +14,7 @@ Legend: **Copy** = match it · **Improve** = match and do better · **Skip (M1)*
 | Owner gets master credentials during onboarding; login with email or phone **+ password** | Improve | Phone **OTP**, no password (spec 001 US-1) |
 | "Most gyms configured within 24 hours" with their team | Improve | Self-serve: sign-up → setup screen → checklist in **< 2 minutes** |
 | Onboarding team migrates members, plans, payments and attendance from spreadsheets | Copy later | Excel import in M2; AI snap-to-import in M3 |
-| 14-day free trial; unlimited members; no per-member fees | Copy | Same pricing shape (decide in Phase 2 strategy) |
+| FAQ: 14-day free trial, unlimited members, no per-member fees. About page: **Growth ₹9,998/yr (up to 600 members), Pro ₹14,998/yr (up to 2,000 members)**. Terms of Service (11 Sep 2026) mention only a 7-day promotional trial whose data is deleted at expiry — the pages disagree | Note | Price anchor for our pricing (Phase 2 strategy): roughly ₹830–1,250/month |
 
 ## 2. Staff, roles & permissions
 | GymForce | Our call | FitForge M1 (spec 001) |
@@ -57,4 +57,4 @@ Public pages don't show: exact permission toggles per role, the owner's first-ru
 - **Our edge in M1:** OTP for owners too, custom roles on every plan, multi-hat staff, capability limits with approvals, audit log, AI safety labels, one member identity across gyms, self-serve setup in minutes.
 - **Not in M1:** biometrics, payroll, white-label apps, website builder, workouts/diet.
 
-Sources: gymforce.in — [/](https://gymforce.in/), [/apps/owners/](https://gymforce.in/apps/owners/), [/apps/members/](https://gymforce.in/apps/members/), [/features/gym-staff-payroll/](https://gymforce.in/features/gym-staff-payroll/), [/features/white-label-gym-software/](https://gymforce.in/features/white-label-gym-software/), [/faq/](https://gymforce.in/faq/), [/sitemap.xml](https://gymforce.in/sitemap.xml), [/robots.txt](https://gymforce.in/robots.txt). Read 30 Nov 2026.
+Sources: gymforce.in — [/](https://gymforce.in/), [/apps/owners/](https://gymforce.in/apps/owners/), [/apps/members/](https://gymforce.in/apps/members/), [/features/gym-staff-payroll/](https://gymforce.in/features/gym-staff-payroll/), [/features/white-label-gym-software/](https://gymforce.in/features/white-label-gym-software/), [/faq/](https://gymforce.in/faq/), [/sitemap.xml](https://gymforce.in/sitemap.xml), [/robots.txt](https://gymforce.in/robots.txt), [/about/](https://gymforce.in/about/), [/terms-of-service/](https://gymforce.in/terms-of-service/). Read 30 Nov 2026.
