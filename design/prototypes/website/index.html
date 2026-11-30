@@ -35,7 +35,7 @@ a{color:inherit}
 .nav .btn{min-height:40px;padding:0 15px;font-size:14px}
 
 /* hero scene */
-.hero{position:relative;height:clamp(640px,56vw,960px);overflow:hidden;background:#C97A7E}
+.hero{position:relative;height:max(640px,min(100vh,1000px));overflow:hidden;background:#C97A7E}
 .hero picture,.hero .art{position:absolute;inset:0;width:100%;height:100%}
 .hero .art{object-fit:cover;object-position:50% 62%;transform-origin:50% 70%;will-change:transform}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(58% 34% at 50% 26%,rgba(70,22,38,.42),rgba(70,22,38,0) 75%),radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(20,14,20,.35) 100%),linear-gradient(180deg,rgba(60,24,40,.38) 0%,rgba(60,24,40,0) 40%)}
@@ -173,7 +173,9 @@ footer nav{display:flex;gap:20px}
 <script>
 {
 try{history.scrollRestoration='manual'}catch(e){}
-if(!location.hash)scrollTo(0,0);
+if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+scrollTo(0,0);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href').slice(1);const t=id==='top'?document.body:document.getElementById(id);if(!t)return;e.preventDefault();t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}));
 const tiles=[
  {n:'₹18,400',l:'Collected today',a:'See payments',c:'g-sage'},
  {n:'12',l:'Plans end this week',a:'Send reminders',c:'g-mus'},
