@@ -9,7 +9,7 @@ _Read first, update last, every session._
 - [x] Spec 001 Staff & roles (draft) → `docs/specs/001-staff-roles/spec.md`
 - [ ] Owner reviews spec 001 + answers open questions
 - [ ] Confirm stack (D-003) and design direction
-- [ ] Push repo to GitHub
+- [x] Push repo to GitHub (draco8804/fit-forge)
 
 ## Next
 1. Spec 001 → `plan.md` (DB schema, RLS policies, API) and `tasks.md`
@@ -19,3 +19,4 @@ _Read first, update last, every session._
 
 ## Log
 - 2026-11-30 — Project started. Research + vision + spec 001 drafted.
+- 2026-11-30 — Decided PWA-first (D-007), MCP architecture (D-008), capability limits (D-009). Repo live on GitHub.
