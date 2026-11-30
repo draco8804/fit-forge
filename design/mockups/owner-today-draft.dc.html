@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FitForge — Today</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F5F3}
+a{color:#16181D}a:hover{color:#2457D6}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #2457D6;outline-offset:2px}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #F4F5F3; font-family: Barlow, system-ui, sans-serif; color: #16181D; font-size: 15px">
+
+<!-- Top bar -->
+<header style="background: #FFFFFF; border-bottom: 1px solid #E2E4E0">
+<div style="max-width: 1320px; margin: 0 auto; padding: 12px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M10 10.5c0-4.2 10-4.2 10 0" fill="none" stroke="#16181D" stroke-width="2.6" stroke-linecap="round"/><path d="M5 18.5a10 8.5 0 0 1 20 0c0 5.5-4.5 7.5-10 7.5S5 24 5 18.5z" fill="#16181D"/><circle cx="15" cy="18.5" r="3.2" fill="#F2A33A"/></svg>
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 0.2px">FitForge</span>
+<span style="color: #B5B9B2; font-size: 20px; margin: 0 2px" aria-hidden="true">/</span>
+<button style="border: 0; background: transparent; font-size: 15px; font-weight: 600; padding: 8px 4px; min-height: 44px; color: #16181D">Iron Temple, Indiranagar</button>
+</div>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px; flex: 1 1 auto">
+<a href="#" aria-current="page" style="padding: 10px 14px; border-radius: 8px; background: #16181D; color: #FFFFFF; text-decoration: none; font-weight: 600">Today</a>
+<a href="#" style="padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 500; color: #474B45">Members</a>
+<a href="#" style="padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 500; color: #474B45">Schedule</a>
+<a href="#" style="padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 500; color: #474B45">Payments</a>
+<a href="#" style="padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 500; color: #474B45">Leads</a>
+<a href="#" style="padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 500; color: #474B45">Staff</a>
+</nav>
+<label style="display: flex; align-items: center; gap: 10px; border: 1.5px solid #16181D; border-radius: 10px; padding: 0 12px; height: 46px; flex: 0 1 340px; box-sizing: border-box">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16181D" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+<input placeholder="Check in a member — name or phone" aria-label="Check in a member by name or phone" style="border: 0; outline: 0; font: inherit; font-size: 15px; background: transparent; width: 100%; color: #16181D">
+<span style="font-size: 12px; color: #474B45; border: 1px solid #D5D8D2; border-radius: 5px; padding: 1px 6px">/</span>
+</label>
+<button style="height: 46px; padding: 0 18px; border-radius: 10px; border: 0; background: #16181D; color: #FFFFFF; font-size: 15px; font-weight: 600">Take payment</button>
+</div>
+</header>
+
+<main style="max-width: 1320px; margin: 0 auto; padding: 32px 32px 56px; display: flex; flex-direction: column; gap: 28px">
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px">
+<div>
+<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 600; line-height: 1.05">Good morning, Rohan</h1>
+<p style="margin: 6px 0 0; color: #474B45; font-size: 16px">Monday, 30 November. 38 people are training right now.</p>
+</div>
+<p style="margin: 0; font-size: 13px; color: #686C66">Sample data for the mockup</p>
+</div>
+
+<!-- Member flow: the hero -->
+<section aria-labelledby="flow-h" style="background: #FFFFFF; border: 1px solid #E2E4E0; border-radius: 14px; overflow: hidden">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; padding: 20px 24px 0">
+<h2 id="flow-h" style="margin: 0; font-size: 18px; font-weight: 600">Member flow</h2>
+<span style="font-size: 14px; color: #474B45">Where everyone is, from first enquiry to renewal</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top: 18px">
+<sc-for list="{{stages}}" as="s" hint-placeholder-count="5">
+<a href="#" style="display: flex; flex-direction: column; gap: 4px; padding: 0 24px 22px; text-decoration: none; color: #16181D; border-left: {{s.divider}}; position: relative">
+<div style="height: 6px; margin: 0 -24px 18px; background: {{s.color}}"></div>
+<span style="font-size: 15px; font-weight: 600">{{s.name}}</span>
+<span style="font-family: 'Barlow Condensed', sans-serif; font-size: 56px; font-weight: 600; line-height: 1; letter-spacing: -0.5px">{{s.count}}</span>
+<span style="font-size: 14px; color: #474B45; line-height: 1.4">{{s.note}}</span>
+<span style="margin-top: 10px; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px">{{s.action}}</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<!-- Two columns -->
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+
+<section aria-labelledby="needs-h" style="flex: 1.7 1 520px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #F2A33A; box-shadow: 0 0 0 4px #FDEBCB" aria-hidden="true"></span>
+<h2 id="needs-h" style="margin: 0; font-size: 18px; font-weight: 600">Needs you today</h2>
+<span style="font-size: 14px; color: #474B45">Forge checked overnight</span>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2E4E0; border-radius: 14px">
+<sc-for list="{{tasks}}" as="t" hint-placeholder-count="4">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 18px 22px; border-top: {{t.border}}">
+<div style="flex: 1 1 280px; min-width: 0">
+<div style="font-size: 16px; font-weight: 600">{{t.title}}</div>
+<div style="font-size: 14px; color: #474B45; margin-top: 3px; line-height: 1.45">{{t.detail}}</div>
+</div>
+<button style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: {{t.btnBorder}}; background: {{t.btnBg}}; color: {{t.btnFg}}; font-size: 14px; font-weight: 600; white-space: nowrap">{{t.cta}}</button>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section aria-labelledby="floor-h" style="flex: 1 1 320px; min-width: 0">
+<h2 id="floor-h" style="margin: 0 0 12px; font-size: 18px; font-weight: 600">On the floor</h2>
+<div style="background: #16181D; color: #FFFFFF; border-radius: 14px; padding: 20px 22px">
+<div style="display: flex; align-items: baseline; gap: 10px">
+<span style="font-family: 'Barlow Condensed', sans-serif; font-size: 64px; font-weight: 600; line-height: 1">38</span>
+<span style="font-size: 15px; color: #C9CCC6">inside of 80 capacity</span>
+</div>
+<div style="display: flex; gap: 3px; margin-top: 14px" role="img" aria-label="38 of 80 capacity used">
+<sc-for list="{{capacity}}" as="c" hint-placeholder-count="20">
+<div style="flex: 1; height: 18px; border-radius: 3px; background: {{c.bg}}"></div>
+</sc-for>
+</div>
+<div style="font-size: 14px; color: #C9CCC6; margin-top: 10px">Busiest at 7 PM. Expect around 70.</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2E4E0; border-radius: 14px; margin-top: 12px">
+<sc-for list="{{checkins}}" as="c" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 12px; padding: 12px 18px; border-top: {{c.border}}">
+<div style="width: 36px; height: 36px; border-radius: 50%; background: #ECEEEA; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600">{{c.ini}}</div>
+<div style="flex: 1; min-width: 0">
+<div style="font-size: 15px; font-weight: 600">{{c.name}}</div>
+<div style="font-size: 13px; color: {{c.noteColor}}">{{c.note}}</div>
+</div>
+<span style="font-size: 13px; color: #686C66">{{c.time}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+</div>
+
+<!-- Payments -->
+<section aria-labelledby="pay-h">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 12px">
+<h2 id="pay-h" style="margin: 0; font-size: 18px; font-weight: 600">Collected today <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 26px; margin-left: 8px">₹18,400</span></h2>
+<a href="#" style="font-size: 14px; font-weight: 600">All payments</a>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2E4E0; border-radius: 14px; overflow-x: auto">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; font-size: 15px">
+<thead>
+<tr style="text-align: left; color: #474B45; font-size: 13px">
+<th style="padding: 14px 22px; font-weight: 500">Member</th>
+<th style="padding: 14px 12px; font-weight: 500">For</th>
+<th style="padding: 14px 12px; font-weight: 500">Paid by</th>
+<th style="padding: 14px 12px; font-weight: 500">Time</th>
+<th style="padding: 14px 22px; font-weight: 500; text-align: right">Amount</th>
+</tr>
+</thead>
+<tbody>
+<sc-for list="{{payments}}" as="p" hint-placeholder-count="4">
+<tr style="border-top: 1px solid #ECEEEA">
+<td style="padding: 14px 22px; font-weight: 600">{{p.name}}</td>
+<td style="padding: 14px 12px; color: #474B45">{{p.plan}}</td>
+<td style="padding: 14px 12px"><span style="font-size: 13px; font-weight: 600; padding: 3px 8px; border-radius: 6px; background: #ECEEEA">{{p.method}}</span></td>
+<td style="padding: 14px 12px; color: #474B45">{{p.time}}</td>
+<td style="padding: 14px 22px; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums">{{p.amt}}</td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</section>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1340}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const stages = [
+      { name: 'Enquiries', count: '9', note: '4 came on WhatsApp this week', action: 'Reply to 3 waiting', color: '#2457D6' },
+      { name: 'On trial', count: '4', note: '2 trials end today', action: 'Offer a plan', color: '#F2C230' },
+      { name: 'Active', count: '486', note: '18 joined in November', action: 'See members', color: '#2F8F5B' },
+      { name: 'Renewing', count: '12', note: 'Due in the next 7 days, ₹38,400', action: 'Send reminders', color: '#16181D' },
+      { name: 'Lapsed', count: '21', note: 'Didn’t renew in the last 30 days', action: 'Win them back', color: '#D8382E' }
+    ].map((s, i) => ({ ...s, divider: i === 0 ? '0' : '1px solid #ECEEEA' }));
+    const dark = { btnBg: '#16181D', btnFg: '#FFFFFF', btnBorder: '0' };
+    const light = { btnBg: '#FFFFFF', btnFg: '#16181D', btnBorder: '1.5px solid #D5D8D2' };
+    const tasks = [
+      { title: '12 memberships end this week', detail: '₹38,400 in renewals. Each member gets a WhatsApp message with a UPI link.', cta: 'Send 12 reminders', ...dark },
+      { title: '5 regulars stopped coming', detail: 'Ananya, Vikram and 3 others haven’t checked in for 10 days or more.', cta: 'See who', ...light },
+      { title: '6 PM HIIT is full, 4 on the waitlist', detail: 'Karan is free at 7 PM. Opening a slot moves the waitlist across.', cta: 'Open 7 PM slot', ...light },
+      { title: '2 trials end today', detail: 'Sneha came 4 times this week. Imran came once.', cta: 'Offer plans', ...light }
+    ].map((t, i) => ({ ...t, border: i === 0 ? '0' : '1px solid #ECEEEA' }));
+    const capacity = Array.from({ length: 20 }, (_, i) => ({ bg: i < 10 ? '#F2A33A' : '#3A3D43' }));
+    const checkins = [
+      { ini: 'SI', name: 'Sneha Iyer', note: 'Trial, visit 4', time: '11:02' },
+      { ini: 'RM', name: 'Rahul Mehta', note: 'Renewed at the desk', time: '10:48' },
+      { ini: 'FK', name: 'Fatima Khan', note: 'Plan ends Thursday', time: '10:40', warn: true },
+      { ini: 'AR', name: 'Aditya Rao', note: 'PT with Priya', time: '10:31' },
+      { ini: 'PN', name: 'Pooja Nair', note: 'Annual member', time: '10:15' }
+    ].map((c, i) => ({ ...c, border: i === 0 ? '0' : '1px solid #ECEEEA', noteColor: c.warn ? '#A8281F' : '#474B45' }));
+    const payments = [
+      { name: 'Rahul Mehta', plan: 'Monthly + PT', method: 'UPI', time: '10:48 AM', amt: '₹6,200' },
+      { name: 'Divya Menon', plan: 'Quarterly', method: 'UPI', time: '9:30 AM', amt: '₹4,500' },
+      { name: 'Arjun Singh', plan: 'Monthly', method: 'Cash', time: '8:15 AM', amt: '₹1,800' },
+      { name: 'Kavya Pillai', plan: 'Quarterly', method: 'Card', time: '7:05 AM', amt: '₹4,500' },
+      { name: 'Manoj Kumar', plan: 'Day pass', method: 'UPI', time: '6:40 AM', amt: '₹1,400' }
+    ];
+    return { stages, tasks, capacity, checkins, payments };
+  }
+}
+</script>
+</body>
+</html>

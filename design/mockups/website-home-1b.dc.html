@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FitForge — Website home, soft version</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Caveat:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EFEFED}
+.btn-dark{background:linear-gradient(180deg,#2E2E2C 0%,#121211 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,0.18),0 1px 2px rgba(0,0,0,0.25),0 6px 16px -4px rgba(0,0,0,0.3)}
+.btn-light{background:linear-gradient(180deg,#FFFFFF 0%,#F6F6F4 100%);box-shadow:inset 0 1px 0 #FFFFFF,0 1px 2px rgba(0,0,0,0.08),0 4px 12px -4px rgba(0,0,0,0.12)}
+.tile{box-shadow:inset 0 1px 0 rgba(255,255,255,0.65),inset 0 0 0 1px rgba(0,0,0,0.04),0 1px 2px rgba(0,0,0,0.05),0 10px 24px -12px rgba(0,0,0,0.18)}
+.glass{background:rgba(255,255,255,0.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4)}
+a{color:#161616}a:hover{color:#55554F}
+a:focus-visible,button:focus-visible{outline:2px solid #161616;outline-offset:3px}
+</style>
+</helmet>
+<div style="font-family: Geist, system-ui, sans-serif; color: #161616; background: radial-gradient(120% 60% at 50% -10%, #FFFFFF 0%, #F4F4F2 40%, #EFEFED 70%); padding: 20px 0 0">
+
+<!-- Floating nav -->
+<header style="max-width: 760px; margin: 0 auto; padding: 0 20px">
+<div class="glass" style="border-radius: 14px; border: 1px solid rgba(255,255,255,0.9); box-shadow: 0 1px 2px rgba(0,0,0,0.05), 0 12px 32px -12px rgba(0,0,0,0.18); padding: 8px 8px 8px 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
+<a href="#" aria-label="FitForge home" style="display: flex; align-items: center; gap: 8px; text-decoration: none">
+<svg width="24" height="24" viewBox="0 0 30 30" aria-hidden="true"><path d="M10 10.5c0-4.2 10-4.2 10 0" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round"/><path d="M5 18.5a10 8.5 0 0 1 20 0c0 5.5-4.5 7.5-10 7.5S5 24 5 18.5z" fill="#161616"/></svg>
+<span style="font-weight: 600; font-size: 17px; letter-spacing: -0.3px">FitForge</span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 22px; flex: 1 1 auto; font-size: 14px">
+<a href="#" style="text-decoration: none">Product</a>
+<a href="#" style="text-decoration: none">For members</a>
+<a href="#" style="text-decoration: none">Pricing</a>
+</nav>
+<a href="#" style="font-size: 14px; text-decoration: none; border: 1px solid #D6D6D2; border-radius: 8px; padding: 9px 14px">Log in</a>
+<a href="#" class="btn-dark" style="font-size: 14px; text-decoration: none; color: #FFFFFF; border-radius: 8px; padding: 10px 15px; font-weight: 500">Start free</a>
+</div>
+</header>
+
+<!-- Hero -->
+<section style="max-width: 1000px; margin: 0 auto; padding: 96px 24px 0; text-align: center; position: relative">
+<h1 style="margin: 0; font-weight: 400; font-size: clamp(40px, 5.6vw, 72px); line-height: 1.04; letter-spacing: -0.045em">Run your gym.<br>Keep your members.</h1>
+<p style="margin: 22px auto 0; max-width: 520px; font-size: 18px; line-height: 1.5; color: #55554F">Memberships, UPI payments, check-ins and WhatsApp reminders, in one simple app built for gyms in India.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 30px">
+<a href="#" class="btn-dark" style="color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 15px; padding: 14px 22px; border-radius: 9px">Start free for 30 days</a>
+<a href="#" class="btn-light" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 14px 22px; border-radius: 9px; border: 1px solid #E2E2DE">Book a demo</a>
+</div>
+<div aria-hidden="true" style="position: absolute; right: 2%; top: 250px; text-align: left">
+<div style="font-family: Caveat, cursive; font-size: 26px; line-height: 1; color: #55554F; transform: rotate(-6deg)">this is your<br>Monday morning!</div>
+<svg width="70" height="80" viewBox="0 0 70 80" fill="none" stroke="#55554F" stroke-width="1.6" stroke-linecap="round"><path d="M40 4c14 20 2 40-22 64"/><path d="M14 58l4 11 11-4"/></svg>
+</div>
+</section>
+
+<!-- Product preview -->
+<section style="max-width: 1080px; margin: 56px auto 0; padding: 0 24px; position: relative">
+<div aria-hidden="true" style="position: absolute; inset: 40px -40px -20px; background: radial-gradient(40% 50% at 20% 40%, rgba(181,211,168,0.75), transparent 70%), radial-gradient(35% 45% at 80% 35%, rgba(203,200,230,0.8), transparent 70%), radial-gradient(35% 45% at 55% 85%, rgba(230,195,218,0.7), transparent 70%), radial-gradient(30% 40% at 40% 10%, rgba(226,208,143,0.6), transparent 70%); filter: blur(40px)"></div>
+<div style="position: relative; transform: perspective(1800px) rotateX(7deg); transform-origin: 50% 0; background: linear-gradient(180deg, rgba(255,255,255,0.75), rgba(255,255,255,0.35)); border: 1px solid rgba(255,255,255,0.9); border-radius: 20px; padding: 12px; box-shadow: 0 2px 4px rgba(0,0,0,0.04), 0 40px 90px -30px rgba(40,40,60,0.35)">
+<div style="background: #FFFFFF; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 18px; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05)" role="img" aria-label="Preview of the FitForge owner dashboard">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<div>
+<div style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em">Good morning, Rohan</div>
+<div style="font-size: 14px; color: #55554F; margin-top: 2px">Iron Temple, Indiranagar. 38 people training now.</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="btn-dark" style="font-size: 13px; padding: 8px 12px; border-radius: 8px; color: #FFFFFF">Check in</span>
+<span class="btn-light" style="font-size: 13px; padding: 8px 12px; border-radius: 8px; border: 1px solid #E2E2DE">Take payment</span>
+<span class="btn-light" style="font-size: 13px; padding: 8px 12px; border-radius: 8px; border: 1px solid #E2E2DE">Add member</span>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px">
+<sc-for list="{{tiles}}" as="t" hint-placeholder-count="4">
+<div class="tile" style="background: {{t.bg}}; border-radius: 12px; padding: 16px; min-height: 120px; display: flex; flex-direction: column">
+<div style="font-size: 34px; font-weight: 400; letter-spacing: -0.03em">{{t.n}}</div>
+<div style="font-size: 13px; color: #2E2E2A">{{t.label}}</div>
+<div style="margin-top: auto; font-size: 13px; font-weight: 500">{{t.action}}</div>
+</div>
+</sc-for>
+</div>
+<div style="border: 1px solid #ECECE8; border-radius: 10px">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="3">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 16px; border-top: {{r.border}}; font-size: 14px">
+<span style="font-weight: 500; flex: 1 1 160px">{{r.name}}</span>
+<span style="color: #55554F; flex: 1 1 160px">{{r.note}}</span>
+<span style="font-size: 12px; padding: 3px 8px; border-radius: 6px; background: {{r.tagBg}}">{{r.tag}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Bento -->
+<section style="max-width: 1000px; margin: 0 auto; padding: 120px 24px 0">
+<h2 style="margin: 0; text-align: center; font-weight: 400; font-size: clamp(32px, 3.8vw, 46px); letter-spacing: -0.04em; line-height: 1.08">What changes in your<br>first week</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 44px">
+<div class="tile" style="background: linear-gradient(160deg, #EEE1B0 0%, #E2D08F 55%, #D7C47C 100%); border-radius: 12px; padding: 20px; min-height: 180px; display: flex; flex-direction: column"><div style="font-size: 40px; letter-spacing: -0.03em">2 taps</div><div style="font-size: 14px; color: #2E2E2A">to check a member in</div><div style="margin-top: auto; font-weight: 600; font-size: 15px">Front desk</div></div>
+<div class="tile" style="background: linear-gradient(160deg, #CDE3C3 0%, #B5D3A8 55%, #A4C896 100%); border-radius: 12px; padding: 20px; min-height: 180px; display: flex; flex-direction: column"><div style="font-size: 40px; letter-spacing: -0.03em">₹ on time</div><div style="font-size: 14px; color: #2E2E2A">UPI link sent on WhatsApp before a plan ends</div><div style="margin-top: auto; font-weight: 600; font-size: 15px">Renewals</div></div>
+<div class="tile" style="grid-column: span 2; background: linear-gradient(160deg, #F0F0EE 0%, #E4E4E2 60%, #DCDCD9 100%); border-radius: 12px; padding: 22px; min-height: 180px; display: flex; flex-direction: column; box-sizing: border-box"><p style="margin: 0; font-size: 19px; line-height: 1.45; letter-spacing: -0.01em">No more notebook. Every member, plan and payment is in one list you can search by name or phone number.</p><div style="margin-top: auto; padding-top: 18px; font-size: 14px; color: #55554F">Import your Excel sheet on day one</div></div>
+<div class="tile" style="grid-column: span 2; background: linear-gradient(160deg, #F0F0EE 0%, #E4E4E2 60%, #DCDCD9 100%); border-radius: 12px; padding: 22px; min-height: 180px; display: flex; flex-direction: column; box-sizing: border-box"><p style="margin: 0; font-size: 19px; line-height: 1.45; letter-spacing: -0.01em">See who stopped coming before they quit. FitForge flags regulars who haven’t checked in for 10 days.</p><div style="margin-top: auto; padding-top: 18px; font-size: 14px; color: #55554F">Win members back with one message</div></div>
+<div class="tile" style="background: linear-gradient(160deg, #DEDCF0 0%, #CBC8E6 55%, #BDB9DE 100%); border-radius: 12px; padding: 20px; min-height: 180px; display: flex; flex-direction: column"><div style="font-size: 40px; letter-spacing: -0.03em">1 app</div><div style="font-size: 14px; color: #2E2E2A">for owner, front desk and trainers</div><div style="margin-top: auto; font-weight: 600; font-size: 15px">Your team</div></div>
+<div class="tile" style="background: linear-gradient(160deg, #F1D8E8 0%, #E6C3DA 55%, #DCB2CE 100%); border-radius: 12px; padding: 20px; min-height: 180px; display: flex; flex-direction: column"><div style="font-size: 40px; letter-spacing: -0.03em">Your app</div><div style="font-size: 14px; color: #2E2E2A">members book classes with your gym’s name on it</div><div style="margin-top: auto; font-weight: 600; font-size: 15px">Members</div></div>
+</div>
+</section>
+
+<!-- Pricing + CTA -->
+<section style="max-width: 760px; margin: 0 auto; padding: 120px 24px 0; text-align: center">
+<h2 style="margin: 0; font-weight: 400; font-size: clamp(32px, 3.8vw, 46px); letter-spacing: -0.04em; line-height: 1.08">One price per gym.<br>Every member included.</h2>
+<p style="margin: 18px 0 0; font-size: 17px; color: #55554F">From [YOUR PRICE] a month. No setup fee. Cancel anytime.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px">
+<a href="#" class="btn-dark" style="color: #FFFFFF; text-decoration: none; font-weight: 500; font-size: 15px; padding: 14px 22px; border-radius: 9px">Start free for 30 days</a>
+<a href="#" class="btn-light" style="text-decoration: none; font-weight: 500; font-size: 15px; padding: 14px 22px; border-radius: 9px; border: 1px solid #E2E2DE">See pricing</a>
+</div>
+</section>
+
+<footer style="max-width: 1000px; margin: 120px auto 0; padding: 28px 24px 40px; border-top: 1px solid #DCDCD8; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #55554F">
+<span>FitForge. Made in India for gyms everywhere.</span>
+<div style="display: flex; gap: 20px"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a></div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      tiles: [
+        { n: '₹18,400', label: 'Collected today', action: 'See payments', bg: 'linear-gradient(160deg, #CDE3C3 0%, #B5D3A8 55%, #A4C896 100%)' },
+        { n: '12', label: 'Plans end this week', action: 'Send reminders', bg: 'linear-gradient(160deg, #EEE1B0 0%, #E2D08F 55%, #D7C47C 100%)' },
+        { n: '4', label: 'On trial', action: 'Offer plans', bg: 'linear-gradient(160deg, #DEDCF0 0%, #CBC8E6 55%, #BDB9DE 100%)' },
+        { n: '21', label: 'Lapsed this month', action: 'Win them back', bg: 'linear-gradient(160deg, #F1D8E8 0%, #E6C3DA 55%, #DCB2CE 100%)' }
+      ],
+      rows: [
+        { name: 'Ananya Sharma', note: 'Quarterly plan ends tomorrow', tag: 'Due', tagBg: '#F1E6BF', border: '0' },
+        { name: 'Sneha Iyer', note: 'Trial, 4th visit this week', tag: 'Trial', tagBg: '#E3E1F3', border: '1px solid #ECECE8' },
+        { name: 'Rahul Mehta', note: 'Paid ₹6,200 by UPI at 10:48', tag: 'Paid', tagBg: '#DCEBD5', border: '1px solid #ECECE8' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
