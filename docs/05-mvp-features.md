@@ -34,7 +34,8 @@ For us, AI-first means: **the AI does the boring work, and a person confirms in 
   2. **Clear data split:** gym-owned = membership, payments, attendance, staff notes. Member-owned = workouts, body measurements, food, goals, profile. The gym can see the member-owned data while the member is with them (with consent); the member keeps it if they leave.
   3. **The receiving gym benefits:** a new member arrives with their history, so the trainer starts on day 1 instead of from zero. That makes portability a selling point to owners, not a threat.
 - **Legal note [V]:** India's DPDP Act does **not** give a right to data portability (unlike GDPR) ([Bird & Bird](https://cm.twobirds.com/en/insights/2023/global/decrypting-indias-new-data-protection-law-key-insights-and-lessons-learned)). So member-owned data is a product choice we make, not something the law requires. Fitness and body data still needs clear consent.
-- **What this changes today:** only the data model. A member is a **global person** (identified by phone number), linked to a gym through a **membership**. Spec 001 already does this for staff ("a phone number can be staff at multiple gyms"). Proposed as D-011.
+- **What this changes today:** only the data model. A member is a **global person** (identified by phone number), linked to a gym through a **membership**. Spec 001 already does this for staff ("a phone number can be staff at multiple gyms"). **Accepted as D-011.**
+- **Several gyms, one person:** a member can hold memberships at more than one gym (e.g. home gym in Pune, another in Mumbai) and switch between them in the app, like switching WhatsApp accounts. **There is no gym search by city** in MVP, because a directory of gyms is a marketplace (guardrail 1). A later, opt-in "travel pass" network, where gyms *choose* to accept visitors and earn from them, is a Phase 3 idea to validate with owners.
 - **To validate (new hypotheses):** H7 — owners accept member-owned workout data if the guardrails are explained. H8 — members value keeping their history across gyms.
 
 ### Learning from Tolan (and other character apps)
@@ -69,6 +70,8 @@ Status: ✅ = market-validated (competitors sell it) · 🔶 = our bet, needs ow
 | T6 | Dues & renewal reminders | Due list + click-to-send WhatsApp (API automation in Phase 2) | ✅ | 003/005 |
 | T7 | Attendance | Member QR + manual check-in; front-desk mode | ✅ | 004 |
 | T8 | Basic reports | Collections, renewals due, attendance; Excel export | ✅ | 005 |
+| T9 | Personal training (PT) packages | Sell a PT package (e.g. 12 sessions), assign a trainer, trainer marks a session done, remaining count shown; commission % per trainer | ✅ GymForce module 6 | new |
+| T10 | Class scheduling | Weekly timetable, capacity, member books from pass link, trainer marks attendance | ✅ GymForce module 8 | new |
 
 ### B. Reasons to switch (AI-first)
 | # | Feature | Pain | Simplest version | AI does / human does | Status |
@@ -78,7 +81,7 @@ Status: ✅ = market-validated (competitors sell it) · 🔶 = our bet, needs ow
 | S3 | **Owner's Daily Brief on WhatsApp** | Owner doesn't open dashboards | 9 PM message: collections by staff, tomorrow's renewals, 5 missing members, one suggested action | AI writes the summary from real numbers / owner reads | 🔶 vision ★2 |
 | S4 | **Missing Members radar + nudge** | Members quietly stop coming | Rule-based list ("usually 4×/week, not seen 10 days") + an AI-drafted personal WhatsApp in the member's language + a count of who came back | AI drafts / staff sends | 🔶 vision ★1 |
 | S5 | **Cash shift close** | Cash leakage at the desk | End of shift: "I have ₹X" vs system total; mismatches go to the owner | No AI | 🔶 vision ★3, H6 |
-| S6 | **Member pass link** (B2B2C seed) | Members need receipts, check-in and dues without installing an app | WhatsApp link → web page with QR pass, membership expiry, dues + pay, visit streak. Login = phone OTP; creates the member's global account | No AI in MVP | 🧪 proposed; roadmap had member PWA in Phase 2 |
+| S6 | **Member pass** (B2B2C seed) | Members need check-in, receipts and dues without installing an app | See §2D | No AI | 🧪 proposed; roadmap had member PWA in Phase 2 |
 
 ### C. Not in MVP, on purpose (GymForce has these)
 | Feature | Why later |
@@ -86,13 +89,41 @@ Status: ✅ = market-validated (competitors sell it) · 🔶 = our bet, needs ow
 | Biometric / door access (eSSL, ZKTeco) | Hardware integration; QR covers MVP. Phase 2. |
 | WhatsApp Business API automation & campaigns | Click-to-send first; API needs Meta approval and per-message cost. Phase 2. |
 | UPI AutoPay | Phase 2 (vision #5). |
-| PT packages, trainer commissions | 🔶 **Ask our gym-owner friend.** If PT is a big revenue line in his gym, it may need to move into MVP. |
-| Class scheduling & bookings | Many Indian gyms are open-floor, not class-based. Validate. |
-| Workout/diet plans, AI coach, Forge | Member side, Phase 2–3 (D-006). |
+| Workout/diet plans, AI coach, Forge character | Member side, Phase 2–3 (D-006). Food logging moved into MVP (D-013). |
 | Payroll, inventory/POS, loyalty, website builder, Meta lead sync, Zoom, multi-branch UI | Not needed to replace paper; adds clutter. |
 | "Chat with your data" connector | GymForce has it; ours comes via the capability-checked API + MCP (D-008), Phase 2. |
 
-### D. What makes this simpler than GymForce (product-rule check)
+### D. Member pass — what it is
+A **member's membership card that lives on his phone**. After joining, the member gets a WhatsApp message with a link. Tapping it opens a simple web page (no app to install). He logs in once with an OTP and sees:
+- his name, photo, plan and **days left**,
+- **dues** with a Pay button (UPI),
+- **check-in**,
+- his visit streak, his PT sessions left, and class bookings.
+
+Check-in options (pick one for MVP):
+| Option | How it works | Pros | Cons |
+|---|---|---|---|
+| **A. Member scans the gym's QR poster** (recommended) | One printed QR at the entrance. The member scans it with his logged-in phone → checked in | No hardware, no staff needed, nothing to screenshot and share | Member needs his phone and data |
+| B. Desk scans the member's QR | The member's pass shows a QR that refreshes every 30 seconds (like a boarding pass); front-desk phone scans it | Staff sees every entry | Needs staff at the desk at all times |
+
+Fallback for both: front desk searches the name and taps Check in. Biometric/turnstile comes in Phase 2.
+
+### E. Member food logging (D-013, proposed: MVP last stage)
+The member logs food the way he'd tell a friend:
+- 🎤 "I ate 2 rotis, dal and a bowl of rice" (Hindi, English or a mix)
+- ⌨️ "12g protein shake"
+- 📷 photo of the plate
+
+The AI turns it into items + amounts + nutrition, shows a **card to confirm or tweak** ("2 roti ✓, dal 1 katori ✓, rice 1 bowl ~ 150 g ✏️"), then saves.
+
+Design rules:
+1. **Ranges, not fake precision.** Photo estimates show a range, e.g. "450–600 kcal". An NIH-led test found photo apps underestimate calories by about a third (see `01-research.md`).
+2. **Sanity checks.** "2 lb chicken breast" is ~900 g (~200 g protein). The AI asks: "That's a lot. Did you mean 2 pieces?" Units (lb, g, katori, piece) are converted automatically.
+3. **Direct macros are fine.** "12 g protein" logs just that, with no guessing.
+4. **Indian food first.** Base data: ICMR-NIN *Indian Food Composition Tables 2017* (528 raw foods, free). It covers **raw** ingredients, so cooked dishes (dal, sabzi, biryani) need our own recipe table. That's real work and a moat.
+5. **Member-owned data (D-011).** It follows the member across gyms. His trainer sees it only with his consent.
+
+### F. What makes this simpler than GymForce (product-rule check)
 - One home screen per role, showing only what that role can do (spec 001 rule 5).
 - No tiers that hide the good stuff: S1–S6 come with every plan.
 - Three ways to do anything: tap, type a sentence, or speak.
@@ -100,13 +131,40 @@ Status: ✅ = market-validated (competitors sell it) · 🔶 = our bet, needs ow
 
 ---
 
-## 3. Decisions needed
-1. **D-011 (proposed):** global member identity (B2B2C foundation). Approve?
-2. **S6 member pass link in MVP** (moves part of the Phase 2 member PWA forward). Approve?
-3. **S1 and S2 in MVP?** They're the most "AI-first" items and the strongest answer to "why switch from GymForce".
-4. **PT and class scheduling:** in or out, after talking to our friend.
+## 3. How the AI works — one assistant, many tools (D-012, proposed)
+We do **not** build a separate AI for each feature. We build:
 
-## 4. Next step
+1. **Tools**: small, reliable actions written once in code, e.g. `add_member`, `record_payment`, `check_in`, `log_food`, `find_missing_members`, `draft_whatsapp`. Each tool already checks capabilities (spec 001). Screens use the same tools.
+2. **One assistant**: a single AI that gets the user's words, voice or photo, plus who they are (role, gym, language). It picks the right tool(s) and fills in the details.
+3. **A safety label on every tool:**
+   | Label | Meaning | Examples |
+   |---|---|---|
+   | **auto** | AI may run it straight away | search, reports, find missing members |
+   | **confirm** | AI prepares it; a person taps Confirm | add member, record payment, log food, send WhatsApp |
+   | **never by AI** | Only a person via the screen | refund, delete member, export data, change roles |
+4. **MCP** is the same tools opened to outside AIs (Claude, ChatGPT) — D-008, Phase 2.
+
+**So a new AI feature = a new tool + its label.** "Log my food", "add Ravi", "who hasn't paid?" all go through the same assistant.
+
+Honest limits: tools are still real code (the AI can't record a payment that the system doesn't know how to record). Every AI call costs money, so we use a small, cheap model for simple parsing and a stronger one only for photos and complex requests. We keep a test set of real phrases ("Ravi 3 mahine 4500 cash") to catch mistakes before release.
+
+## 4. Decisions
+| # | Decision | Status |
+|---|---|---|
+| D-011 | One person across gyms; switch gyms; no gym search | ✅ Accepted |
+| T9, T10 | PT packages and class scheduling in MVP | ✅ Accepted |
+| S1, S2 | Snap-to-import and quick entry in MVP | ⬜ Pending |
+| S6 | Member pass in MVP; check-in option A (scan gym poster) | ⬜ Pending |
+| D-012 | One assistant, many tools | ⬜ Pending |
+| D-013 | Member food logging in MVP (last stage) | ⬜ Pending |
+
+### Build order (proposed)
+1. Owner & staff basics: T1–T10 (exit test: a full week without paper)
+2. AI owner tools: S1, S2, S3, S4, S5
+3. Member pass S6
+4. Member food logging (D-013)
+
+## 5. Next step
 **Deep dive into roles & capabilities (spec 001).** It's already drafted. We'll review it together and add:
 - the **Member** as an actor (what a member can see and do in the pass link),
 - the **AI** as an actor (which capabilities AI may use on its own, which need confirmation, and which are never allowed — GymForce, for example, excludes payments, refunds and data export from its connector).
