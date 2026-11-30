@@ -1,6 +1,6 @@
 # Spec 001 — Owner onboarding, staff, roles & capabilities
 
-**Status:** Draft — awaiting owner review (§10–12 added 30 Nov 2026)
+**Status:** Complete — all questions answered 30 Nov 2026. Formal approval before `plan.md` and code.
 **Why first:** The first thing a gym owner does is set up his gym and his people. Every later feature
 (payments, attendance, reports) asks "is this person allowed?" — so permissions must exist before anything else.
 
@@ -172,11 +172,12 @@ Notes:
 Payroll, shift scheduling, commissions, staff attendance via biometric, multi-branch UI, custom
 capability creation.
 
-## 9. Open questions for owner (proposed defaults in bold)
-- Q1: Front Desk `members.contact` → **masked** (can message, can't copy numbers)?
-- Q2: Manager `payments.refund` → **up to ₹2,000, above that needs owner approval**?
-- Q3: Front Desk `memberships.discount` → **up to 10%**?
-- Q4: Keep "Accountant" default role in MVP → **yes, it costs nothing (it's just a bundle)**?
+## 9. Default settings (answered by owner, 30 Nov 2026 — all defaults accepted)
+These are only the starting values for the **default roles**. Owners can change every one of them in the role editor (§11).
+- ✅ Q1: Front Desk `members.contact` → **masked** (can message, can't copy numbers)?
+- ✅ Q2: Manager `payments.refund` → **up to ₹2,000, above that needs owner approval**?
+- ✅ Q3: Front Desk `memberships.discount` → **up to 10%**?
+- ✅ Q4: Keep "Accountant" default role in MVP → **yes, it costs nothing (it's just a bundle)**?
 
 ---
 

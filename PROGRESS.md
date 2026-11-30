@@ -7,7 +7,7 @@ _Read first, update last, every session._
 - [x] Product vision + unique features + website story → `docs/02-product-vision.md`
 - [x] Roadmap → `docs/03-roadmap.md`
 - [x] Spec 001 Staff & roles (draft) → `docs/specs/001-staff-roles/spec.md`
-- [ ] Owner reviews spec 001 + answers open questions
+- [x] Owner reviews spec 001 + answers open questions (defaults accepted)
 - [ ] Confirm stack (D-003) and design direction
 - [x] Push repo to GitHub (draco8804/fit-forge)
 - [x] Phase 1 market research, sections 1–2 → `docs/04-market-research.md`
@@ -37,3 +37,4 @@ _Read first, update last, every session._
 - 2026-11-30 — GymForce inventory for M1 (`docs/06-gymforce-inventory.md`) from 8 public pages; no bulk crawl (robots.txt forbids AI training).
 - 2026-11-30 — Spec 001 §10–12: onboarding flows, custom-role creation (copy / describe with AI / edit person), Member and AI actors. Order decided: roles → brand → app screens → website. GymForce = demo only; checklist in doc 06.
 - 2026-11-30 — D-017: M1 roles = tick-box UI, AI role creation in M3. GymForce staff screen notes added (doc 06 §2a).
+- 2026-11-30 — Spec 001 defaults accepted (masked phone for front desk, manager refunds ≤ ₹2,000, front-desk discount ≤ 10%, Accountant role kept). D-009 accepted. Next: brand.

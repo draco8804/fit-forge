@@ -11,7 +11,7 @@
 
 | D-007 | 2026-11-30 | MVP = responsive web app installable as PWA (owner + staff). Native member app later | One codebase, no app-store review, ships updates instantly; front desk often uses a laptop/tablet anyway | Accepted |
 | D-008 | 2026-11-30 | AI architecture: build a capability-checked API first. In-app AI features call it; an MCP server (Phase 2) exposes the same API to outside assistants (Claude, ChatGPT) | One permission system for humans, in-app AI and external AI. MCP is a door, not the features themselves | Accepted |
-| D-009 | 2026-11-30 | Capabilities can carry limits (amount, %, masked); over-limit actions become approval requests | Covers "manager can refund small amounts" without new roles | Proposed |
+| D-009 | 2026-11-30 | Capabilities can carry limits (amount, %, masked); over-limit actions become approval requests | Covers "manager can refund small amounts" without new roles | Accepted |
 | D-010 | 2026-11-30 | Product rule: if a feature makes the app more powerful but significantly harder to use, it isn't finished being designed | Simplicity is our edge over feature-heavy competitors (GymForce lists 12 modules across 3 tiers) | Accepted |
 | D-011 | 2026-11-30 | B2B2C foundation: a member is a global person (phone identity) linked to gyms through memberships. Gym owns membership/payment/attendance data; member owns workouts, body metrics, food, goals | "The membership belongs to the gym, the fitness journey belongs to the member." Cheap to model now, a costly migration later. Guardrails in `05-mvp-features.md` §1. A member can hold memberships at several gyms and switch between them; no gym search/marketplace (guardrail 1) | Accepted |
 | D-012 | 2026-11-30 | One AI assistant, many tools. Every action (record payment, log food, check in…) is built once as a capability-checked **tool**. A single AI assistant chooses tools from what the user says, types or photographs. Each tool is marked *auto*, *confirm* or *never-by-AI*. The same tools are exposed to outside AIs via MCP (D-008) | New AI features become "add a tool", not "build a new AI". One permission system for screens, in-app AI and external AI. Extends D-008 | Accepted |
@@ -25,6 +25,5 @@
 - Stack confirmation (D-003)
 - Brand: colours, logo, tone — do you have a design/Figma, or do we create the design system?
 - Website: owner-primary with two doors (recommended) — confirm
-- Spec 001 §9 questions
 - D-016 AI cost strategy (bring-your-own AI + small in-app AI)
 - Repo is public: keep strategy docs public, or make the repo private?
