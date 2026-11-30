@@ -18,6 +18,8 @@ quietly slipping away before they leave.**
 5. **Ask, don't hunt.** A command bar: "who hasn't paid this month?", "add member Ravi 3-month plan".
 6. **Calm UI.** Few colours, big tap targets, no feature clutter. Hide what a role can't use.
 7. **Honest AI.** AI suggests; humans confirm money and messages. Show ranges, not fake precision.
+8. **Power without complexity (D-010).** If a feature makes us more powerful but harder to use, it isn't designed yet.
+9. **Gym owns the membership; member owns the journey (D-011, proposed).** No marketplace or other-gym ads inside a gym's member experience.
 
 ## Unique features — shortlist (keep it uncluttered)
 Each one is tied to a real pain. ★ = in MVP.

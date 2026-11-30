@@ -12,7 +12,10 @@ _Read first, update last, every session._
 - [x] Push repo to GitHub (draco8804/fit-forge)
 - [x] Phase 1 market research, sections 1–2 → `docs/04-market-research.md`
 - [ ] Phase 1 sections 3–7: review mining, product walkthroughs, India specifics, AI apps, gap analysis
-- [ ] Validate hypotheses H1–H6 with real gym owners (first: our gym-owner friend)
+- [x] MVP feature list (draft) → `docs/05-mvp-features.md`
+- [ ] Owner reviews MVP list + D-011
+- [ ] Roles & capabilities deep dive: add Member and AI as actors in spec 001
+- [ ] Validate hypotheses H1–H8 with real gym owners (first: our gym-owner friend)
 
 ## Next
 1. Spec 001 → `plan.md` (DB schema, RLS policies, API) and `tasks.md`
@@ -24,3 +27,4 @@ _Read first, update last, every session._
 - 2026-11-30 — Project started. Research + vision + spec 001 drafted.
 - 2026-11-30 — Decided PWA-first (D-007), MCP architecture (D-008), capability limits (D-009). Repo live on GitHub.
 - 2026-11-30 — Market research sections 1–2: admin features are commodity in India; first 90 days of retention is the gap. Hypotheses H1–H6 logged.
+- 2026-11-30 — MVP feature list drafted: 8 table-stakes + 6 AI-first features. D-010 product rule accepted; D-011 B2B2C identity proposed.
