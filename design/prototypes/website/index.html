@@ -24,7 +24,7 @@ a{color:inherit}
 .nav{position:fixed;inset:14px 0 auto;z-index:20;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
 .nav-in{pointer-events:auto;width:min(1180px,100%);display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding:10px 10px 10px 18px;border-radius:16px;border:1px solid transparent;transition:background .35s,box-shadow .35s,border-color .35s,backdrop-filter .35s}
 .nav-in,.nav.solid .nav-in{background:rgba(255,255,255,.7);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border-color:rgba(255,255,255,.9);box-shadow:0 1px 2px rgba(0,0,0,.05),0 14px 34px -14px rgba(0,0,0,.2)}
-.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:18px;letter-spacing:-.02em;color:var(--accent-deep)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:18px;letter-spacing:-.02em;color:var(--ink)}
 .links{display:flex;gap:24px;flex:1;font-size:15px}
 .links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:10px;font:500 15px Geist,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .15s,box-shadow .15s}
@@ -35,7 +35,7 @@ a{color:inherit}
 .nav .btn{min-height:40px;padding:0 15px;font-size:14px}
 
 /* hero scene */
-.hero{position:relative;height:min(100svh,1000px);min-height:640px;overflow:hidden;background:#C97A7E}
+.hero{position:relative;height:clamp(640px,56vw,960px);overflow:hidden;background:#C97A7E}
 .hero picture,.hero .art{position:absolute;inset:0;width:100%;height:100%}
 .hero .art{object-fit:cover;object-position:50% 62%;transform-origin:50% 70%;will-change:transform}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(58% 34% at 50% 26%,rgba(70,22,38,.42),rgba(70,22,38,0) 75%),radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(20,14,20,.35) 100%),linear-gradient(180deg,rgba(60,24,40,.38) 0%,rgba(60,24,40,0) 40%)}
@@ -172,6 +172,8 @@ footer nav{display:flex;gap:20px}
 
 <script>
 {
+try{history.scrollRestoration='manual'}catch(e){}
+if(!location.hash)scrollTo(0,0);
 const tiles=[
  {n:'₹18,400',l:'Collected today',a:'See payments',c:'g-sage'},
  {n:'12',l:'Plans end this week',a:'Send reminders',c:'g-mus'},
