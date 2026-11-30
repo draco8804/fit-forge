@@ -35,12 +35,12 @@ a{color:inherit}
 .nav .btn{min-height:40px;padding:0 15px;font-size:14px}
 
 /* hero scene */
-.hero{position:relative;height:max(640px,min(100vh,1000px));overflow:hidden;background:#C97A7E}
+.hero{position:relative;height:max(680px,min(100vh,1040px),54vw);overflow:hidden;background:#C97A7E}
 .hero picture,.hero .art{position:absolute;inset:0;width:100%;height:100%}
 .hero .art{object-fit:cover;object-position:50% 62%;transform-origin:50% 70%;will-change:transform}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(58% 34% at 50% 26%,rgba(70,22,38,.42),rgba(70,22,38,0) 75%),radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(20,14,20,.35) 100%),linear-gradient(180deg,rgba(60,24,40,.38) 0%,rgba(60,24,40,0) 40%)}
 .fade{position:absolute;z-index:1;inset:auto 0 0;height:16%;background:linear-gradient(180deg,rgba(239,239,237,0),var(--bg))}
-.hero-copy{position:absolute;z-index:2;inset:clamp(96px,14vh,150px) 0 auto;text-align:center;padding:0 20px;color:#fff}
+.hero-copy{position:absolute;z-index:2;inset:max(108px,9%) 0 auto;text-align:center;padding:0 20px;color:#fff}
 h1{margin:0 auto;max-width:15ch;font-weight:400;font-size:clamp(40px,6vw,80px);line-height:1.02;letter-spacing:-.045em;text-wrap:balance}
 .hero h1{text-shadow:0 2px 30px rgba(80,20,30,.35)}
 .lede{margin:18px auto 0;max-width:52ch;font-size:clamp(16px,1.4vw,19px);color:var(--ink2)}
@@ -102,6 +102,8 @@ h2{margin:0 auto;text-align:center;font-weight:400;font-size:clamp(32px,4vw,52px
 footer{max-width:1060px;margin:0 auto;padding:28px max(5vw,16px) 44px;border-top:1px solid #DCDCD8;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px;color:var(--ink2)}
 footer nav{display:flex;gap:20px}
 
+@media(min-width:1100px){.hero h1{max-width:22ch}}
+@media(max-width:700px){.hero{height:max(760px,100svh)}.hero .art{object-position:50% 100%}.hero-copy{inset:96px 0 auto}}
 @media(max-width:860px){.links{display:none}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.note{display:none}}
 @media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.wide{grid-column:auto}.nav .light{display:none}.hero{min-height:640px}}
 @media(prefers-reduced-motion:reduce){.frame{transform:none!important}.art{transform:none!important}.b:hover{transform:none}}
