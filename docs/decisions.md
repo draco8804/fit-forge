@@ -12,9 +12,12 @@
 | D-007 | 2026-11-30 | MVP = responsive web app installable as PWA (owner + staff). Native member app later | One codebase, no app-store review, ships updates instantly; front desk often uses a laptop/tablet anyway | Accepted |
 | D-008 | 2026-11-30 | AI architecture: build a capability-checked API first. In-app AI features call it; an MCP server (Phase 2) exposes the same API to outside assistants (Claude, ChatGPT) | One permission system for humans, in-app AI and external AI. MCP is a door, not the features themselves | Accepted |
 | D-009 | 2026-11-30 | Capabilities can carry limits (amount, %, masked); over-limit actions become approval requests | Covers "manager can refund small amounts" without new roles | Proposed |
+| D-010 | 2026-11-30 | Visual direction locked: website **1B "soft"**: light-grey canvas, white glass surfaces, black primary buttons, four muted pastels with fixed meanings (sage = paid, mustard = due, lavender = trial, blush = lapsed), Geist type. Tokens in `docs/05-design-system.md` | Founder picked it over the bold-gradient 1A; calm and gender-neutral, avoids black+neon fitness clichés; pastels double as status colours on the dashboard | Accepted |
+| D-011 | 2026-11-30 | Member app may be more colourful than the owner dashboard (same pastel family, used larger) | Owner side needs calm and readability; member side needs warmth and motivation | Accepted |
+| D-012 | 2026-11-30 | Mascot "Forge": funny, no glow. Character design parked until after the website | Founder preference; website comes first | Accepted |
 
 ## Open questions
 - Stack confirmation (D-003)
-- Brand: colours, logo, tone — do you have a design/Figma, or do we create the design system?
+- ~~Brand colours~~ → D-010. Logo and tone still open.
 - Website: owner-primary with two doors (recommended) — confirm
 - Spec 001 §9 questions
