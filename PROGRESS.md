@@ -38,3 +38,4 @@ _Read first, update last, every session._
 - 2026-11-30 — Spec 001 §10–12: onboarding flows, custom-role creation (copy / describe with AI / edit person), Member and AI actors. Order decided: roles → brand → app screens → website. GymForce = demo only; checklist in doc 06.
 - 2026-11-30 — D-017: M1 roles = tick-box UI, AI role creation in M3. GymForce staff screen notes added (doc 06 §2a).
 - 2026-11-30 — Spec 001 defaults accepted (masked phone for front desk, manager refunds ≤ ₹2,000, front-desk discount ≤ 10%, Accountant role kept). D-009 accepted. Next: brand.
+- 2026-11-30 — Website directions A/B/C built in Figma (`docs/brand/website-directions.md`). Mobbin needs a paid plan. Awaiting owner's pick.
